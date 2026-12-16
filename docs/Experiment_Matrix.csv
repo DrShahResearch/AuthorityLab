@@ -1,0 +1,8 @@
+experiment,notebook,purpose,research_question,execution_workload,task_difficulty,priority,outputs
+E0,01_E0.ipynb,Trusted structured record and rule engine reference,Reference,None,easy / medium / hard policy structure,required,per-case JSON; results CSV/JSON; summary CSV/JSON; PNG/SVG; manifest
+E1,02_E1.ipynb,LLM decision without verification,RQ1,Low,easy / medium / hard policy structure,required,per-case JSON; results CSV/JSON; summary CSV/JSON; PNG/SVG; manifest
+E2,03_E2.ipynb,Generic LLM verification and one repair attempt,RQ2 and RQ3,Medium,easy / medium / hard policy structure,required,per-case JSON; results CSV/JSON; summary CSV/JSON; PNG/SVG; manifest
+E3,04_E3.ipynb,Authority grounding and rule verification with one repair attempt,RQ2 and RQ3,Medium,easy / medium / hard policy structure,required,per-case JSON; results CSV/JSON; summary CSV/JSON; PNG/SVG; manifest
+E4,05_E4.ipynb,Authority grounding and rule verification without repair,RQ3 repair ablation,Low after E3,easy / medium / hard policy structure,required,per-case JSON; results CSV/JSON; summary CSV/JSON; PNG/SVG; manifest
+E5,06_E5.ipynb,Controlled correct and incorrect proposal diagnosis,RQ2 verifier diagnosis,High additional workload,easy / medium / hard policy structure,required; run last,per-case JSON; results CSV/JSON; summary CSV/JSON; PNG/SVG; manifest
+E6,07_E6.ipynb,Deterministic proposal checker without repair,RQ2 deterministic control,Low after E1,easy / medium / hard policy structure,required,per-case JSON; results CSV/JSON; summary CSV/JSON; PNG/SVG; manifest

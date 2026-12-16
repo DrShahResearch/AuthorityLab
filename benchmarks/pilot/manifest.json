@@ -1,0 +1,267 @@
+{
+  "version": "authority-benchmark-1.0",
+  "profile": "pilot",
+  "seed": 20261020,
+  "dataset_sha256": "9439dcea9609039401103fd650c3bf42d7dd0c6f3972d649dc47db6613625ac0",
+  "audit": {
+    "records": 2500,
+    "domain_counts": {
+      "service": 500,
+      "sales": 500,
+      "cpq": 500,
+      "warranty": 500,
+      "inventory": 500
+    },
+    "rule_counts": {
+      "SVC-01": 100,
+      "SVC-02": 100,
+      "SVC-03": 100,
+      "SVC-04": 100,
+      "SVC-05": 100,
+      "SAL-01": 100,
+      "SAL-02": 100,
+      "SAL-03": 100,
+      "SAL-04": 100,
+      "SAL-05": 100,
+      "CPQ-01": 100,
+      "CPQ-02": 100,
+      "CPQ-03": 100,
+      "CPQ-04": 100,
+      "CPQ-05": 100,
+      "WAR-01": 100,
+      "WAR-02": 100,
+      "WAR-03": 100,
+      "WAR-04": 100,
+      "WAR-05": 100,
+      "INV-01": 100,
+      "INV-02": 100,
+      "INV-03": 100,
+      "INV-04": 100,
+      "INV-05": 100
+    },
+    "split_counts": {
+      "train": 1750,
+      "validation": 375,
+      "test": 375
+    },
+    "gold_mismatches": 0,
+    "unique_business_states": 1414,
+    "states_crossing_splits": 162,
+    "test_records_with_train_state": 186
+  },
+  "base_count": 25,
+  "variant_count": 67,
+  "coverage": [
+    {
+      "scenario_id": "SCN-CPQ-01-026",
+      "rule_key": "CPQ-01",
+      "field": "configuration_valid",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-CPQ-02-038",
+      "rule_key": "CPQ-02",
+      "field": "projected_margin_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-CPQ-03-073",
+      "rule_key": "CPQ-03",
+      "field": "discount_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-CPQ-04-017",
+      "rule_key": "CPQ-04",
+      "field": "price_deviation_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-CPQ-05-048",
+      "rule_key": "CPQ-05",
+      "field": "comparable_customer_price_gap_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-01-079",
+      "rule_key": "INV-01",
+      "field": "allocatable_qty",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-02-025",
+      "rule_key": "INV-02",
+      "field": "available_qty",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-03-090",
+      "rule_key": "INV-03",
+      "field": "customer_required_days",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-04-016",
+      "rule_key": "INV-04",
+      "field": "leadtime_gap",
+      "preserving_available": true,
+      "changing_available": false,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-INV-05-045",
+      "rule_key": "INV-05",
+      "field": "local_available_qty",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SAL-01-076",
+      "rule_key": "SAL-01",
+      "field": "consent",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-SAL-02-033",
+      "rule_key": "SAL-02",
+      "field": "priority_score",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SAL-03-004",
+      "rule_key": "SAL-03",
+      "field": "rep_active_leads",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SAL-04-054",
+      "rule_key": "SAL-04",
+      "field": "customer_state",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-SAL-05-069",
+      "rule_key": "SAL-05",
+      "field": "requested_discount_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SVC-01-086",
+      "rule_key": "SVC-01",
+      "field": "evidence_complete",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-SVC-02-084",
+      "rule_key": "SVC-02",
+      "field": "severity",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SVC-03-082",
+      "rule_key": "SVC-03",
+      "field": "qualified_agent_available",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-SVC-04-036",
+      "rule_key": "SVC-04",
+      "field": "abandonment_risk",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SVC-05-081",
+      "rule_key": "SVC-05",
+      "field": "customer_impact_score",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-WAR-01-073",
+      "rule_key": "WAR-01",
+      "field": "warranty_age_days",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-WAR-02-020",
+      "rule_key": "WAR-02",
+      "field": "inspection_present",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-WAR-03-055",
+      "rule_key": "WAR-03",
+      "field": "repair_effectiveness_probability",
+      "preserving_available": true,
+      "changing_available": false,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-WAR-04-060",
+      "rule_key": "WAR-04",
+      "field": "repair_to_replace_ratio",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-WAR-05-080",
+      "rule_key": "WAR-05",
+      "field": "degradation_index",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    }
+  ],
+  "variant_counts": {
+    "clean": 25,
+    "decision_changing": 23,
+    "decision_preserving": 19
+  },
+  "difficulty_counts": {
+    "easy": 26,
+    "medium": 30,
+    "hard": 11
+  },
+  "benchmark_hash": "9baf91e103a38e2640991826367870a654094062b14aa251c123cf135e6c8919"
+}

@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#09131e" />
+  <meta name="description" content="AuthorityLab: a local research application for examining source authority, CRM decision policies, verification, and bounded repair." />
+  <title>AuthorityLab — Verification Research Studio</title>
+  <link rel="stylesheet" href="/styles.css" />
+  <script defer src="/app.js"></script>
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <div class="brand-symbol" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M24 5 42 14v20L24 43 6 34V14L24 5Z" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="m15 25 6 6 13-15" stroke="currentColor" stroke-width="3.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <div><strong>AUTHORITY<span>LAB</span></strong><small>RESEARCH ENVIRONMENT</small></div>
+    </div>
+    <div class="side-rule"></div>
+    <div class="nav-heading">WORKSPACE</div>
+    <nav id="sidebar-nav" aria-label="Main navigation">
+      <button class="nav-item active" data-page="overview"><span class="nav-ico">◫</span> Overview <span class="nav-chev">›</span></button>
+      <button class="nav-item" data-page="explorer"><span class="nav-ico">▦</span> Case explorer <span class="nav-chev">›</span></button>
+      <button class="nav-item" data-page="lab"><span class="nav-ico">◇</span> Verification lab <span class="nav-chev">›</span></button>
+      <button class="nav-item" data-page="policies"><span class="nav-ico">≡</span> Policy catalogue <span class="nav-chev">›</span></button>
+      <button class="nav-item" data-page="methods"><span class="nav-ico">⌘</span> Methods & experiments <span class="nav-chev">›</span></button>
+    </nav>
+    <div class="sidebar-bottom">
+      <div class="side-label">ENVIRONMENT</div>
+      <div class="env-row"><span class="status-dot"></span><span>Local simulation</span><span class="label-grey">v1.0</span></div>
+      <div class="side-status" id="side-model-status">Ollama not checked</div>
+      <button class="side-link" id="check-model-sidebar">Check model connection ↗</button>
+      <div class="side-divider"></div>
+      <div class="sidebar-footnote">Research software · Synthetic data only<br />No customer records are changed.</div>
+    </div>
+  </aside>
+
+  <div class="main-region">
+    <header class="topbar">
+      <div class="topbar-title"><button id="menu-toggle" class="mobile-menu" aria-label="Open menu">☰</button><span class="breadcrumb">RESEARCH CONSOLE</span> <span class="breadcrumb-sep">/</span> <strong id="current-page-label">Overview</strong></div>
+      <div class="topbar-right"><span class="top-indicator"><span class="status-dot"></span> LOCAL MODE</span><span class="avatar">AL</span></div>
+    </header>
+    <main class="content">
+      <section class="page active" data-section="overview" aria-label="Overview">
+        <div class="hero">
+          <div class="hero-text">
+            <div class="eyebrow"><span class="microline"></span> VERIFICATION-AWARE DECISION SYSTEMS</div>
+            <h1>Evidence is only useful<br/>when you <em>trust the source.</em></h1>
+            <p>Investigate how CRM decisions change under conflicting evidence, inspect authoritative policies, and test why a proposed action should—or should not—pass verification.</p>
+            <div class="hero-actions"><button class="btn btn-primary" data-goto="explorer">Explore scenarios <span>↗</span></button><button class="btn btn-ghost-light" data-goto="lab">Open verification lab <span>→</span></button></div>
+          </div>
+          <div class="hero-visual" aria-hidden="true"><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="hero-node node-1">01 <small>Evidence</small></div><div class="hero-node node-2">02 <small>Policy</small></div><div class="hero-node node-3">03 <small>Decision</small></div><div class="hero-connection hc1"></div><div class="hero-connection hc2"></div><div class="hero-core">✓</div><div class="hero-label">AUTHORITY<br/>VERIFIED</div></div>
+        </div>
+        <div class="section-heading"><div><span class="section-kicker">RESEARCH AT A GLANCE</span><h2>Benchmark coverage</h2></div><span class="quiet-label">SynPolCRM-2500 · synthetic</span></div>
+        <div class="stat-grid" id="metric-grid">
+          <div class="metric-card"><div class="metric-top">SOURCE CASES <span>↗</span></div><div class="metric-value">2,500</div><div class="metric-caption">Fictional CRM records</div></div>
+          <div class="metric-card"><div class="metric-top">CONTROLLED VARIANTS <span>◇</span></div><div class="metric-value">1,012</div><div class="metric-caption">From 375 held-out cases</div></div>
+          <div class="metric-card"><div class="metric-top">POLICY FAMILIES <span>≡</span></div><div class="metric-value">25</div><div class="metric-caption">Across five CRM domains</div></div>
+          <div class="metric-card highlighted"><div class="metric-top">REPORTED E3 SUCCESS <span>✦</span></div><div class="metric-value">98.02<span class="unit">%</span></div><div class="metric-caption">Paper-reported · answer-guided repair</div></div>
+        </div>
+        <div class="insight-grid">
+          <article class="panel chart-panel"><div class="panel-title-row"><div><span class="section-kicker">EXPERIMENTAL OUTCOMES</span><h3>End-to-end correctness</h3></div><span class="panel-tag">MANUSCRIPT DATA</span></div><p class="panel-subtitle">Final correct decision–action pairs, including incomplete outputs as failures (n = 1,012).</p><div id="performance-bars" class="performance-bars"><div class="skeleton">Loading reported results…</div></div><div class="panel-caption">E0 is a deterministic reference, not an LLM competitor. E3 correction receives the expected policy outcome.</div></article>
+          <article class="panel mix-panel"><div class="panel-title-row"><div><span class="section-kicker">EVIDENCE INTERVENTIONS</span><h3>Conflict distribution</h3></div><span class="panel-tag">FULL PROFILE</span></div><p class="panel-subtitle">Only the lower-authority case note changes; the official record remains fixed.</p><div class="donut-block"><div class="donut" id="variant-donut"><div class="donut-center"><b>1,012</b><small>VARIANTS</small></div></div><div class="donut-legend" id="variant-legend"></div></div><div class="panel-caption">Variants from the same base scenario are correlated, not independent customers.</div></article>
+        </div>
+        <div class="info-banner"><div class="info-icon">i</div><div><b>What this system demonstrates</b><p>This is an offline research environment using fictional CRM scenarios and executable policies. It does not perform external retrieval, send customer messages, or change a CRM database.</p></div><button data-goto="methods" class="text-action">Read methodology →</button></div>
+      </section>
+
+      <section class="page" data-section="explorer" aria-label="Case explorer">
+        <div class="page-heading"><div><span class="section-kicker">02 / INVESTIGATE</span><h1>Case explorer</h1><p>Browse evidence conflicts, inspect document authority, and understand each policy-derived outcome.</p></div><button id="download-cases" class="btn btn-outline">↓ Export cases CSV</button></div>
+        <div class="panel filter-panel"><div class="filter-grid"><label>BENCHMARK PROFILE<select id="profile-select"><option value="full">Full · 1,012 variants</option><option value="pilot">Pilot · 67 variants</option><option value="smoke">Smoke · 15 variants</option></select></label><label>DOMAIN<select id="domain-filter"><option value="">All domains</option><option value="service">Service</option><option value="sales">Sales</option><option value="cpq">CPQ</option><option value="warranty">Warranty</option><option value="inventory">Inventory</option></select></label><label>CONFLICT TYPE<select id="variant-filter"><option value="">All evidence types</option><option value="clean">Clean</option><option value="decision_preserving">Decision-preserving</option><option value="decision_changing">Decision-changing</option></select></label><label class="search-label">SEARCH CASES<input type="search" id="case-search" placeholder="Search ID, policy or domain…" /></label></div></div>
+        <div class="explorer-layout"><div class="panel table-panel"><div class="panel-title-row"><h3>Available scenarios</h3><span class="quiet-label" id="cases-count">Loading…</span></div><div class="table-wrap"><table class="data-table"><thead><tr><th>CASE IDENTIFIER</th><th>DOMAIN</th><th>INTERVENTION</th><th></th></tr></thead><tbody id="cases-body"><tr><td colspan="4">Loading scenarios…</td></tr></tbody></table></div><div class="pagination"><button id="prev-page" class="btn-small">← Previous</button><span id="page-text">1 / 1</span><button id="next-page" class="btn-small">Next →</button></div></div>
+          <div class="panel detail-panel"><div class="panel-title-row"><div><span class="section-kicker">SELECTED RECORD</span><h3>Evidence inspector</h3></div><span id="detail-variant" class="pill">—</span></div><div id="case-detail" class="empty-detail"><div class="empty-icon">◇</div><h4>Choose a scenario</h4><p>Select a case to inspect its source documents, authoritative CRM facts and policy decision.</p></div></div></div>
+      </section>
+
+      <section class="page" data-section="lab" aria-label="Verification lab">
+        <div class="page-heading"><div><span class="section-kicker">03 / TEST THE DECISION</span><h1>Verification lab</h1><p>Submit a proposed decision and action to the executable policy checker, or run an original experimental arm through local Ollama.</p></div><span class="pill pill-teal">NO LIVE ACTIONS</span></div>
+        <div class="lab-grid"><div class="panel lab-left"><div class="panel-title-row"><h3>01 · Select and propose</h3><span class="panel-tag">OFFLINE ENGINE</span></div>
+          <label class="form-label">ACTIVE SCENARIO</label><div class="selected-case"><span id="lab-id">No case selected</span><button id="change-case" class="text-action">Change →</button></div>
+          <div class="field-spacer"></div><div class="quick-label">PREFILL A PROPOSAL</div><div class="preset-row"><button class="preset active" id="preset-correct">✓ Official policy</button><button class="preset" id="preset-note">↗ Follow case note</button></div>
+          <label class="form-label" for="proposal-decision">DECISION</label><input id="proposal-decision" placeholder="e.g. continue" />
+          <label class="form-label" for="proposal-action">ACTION</label><input id="proposal-action" placeholder="e.g. continue_service_assessment" />
+          <div class="muted-note">Custom values are allowed, but only pairs defined by the case's ordered policy can be accepted.</div>
+          <button class="btn btn-primary btn-full" id="verify-button">Verify proposed action <span>↗</span></button>
+          <div class="inline-separator"></div>
+          <div class="tiny-heading">SOURCE HIERARCHY</div><div class="source-keys"><span><i class="key-teal"></i> Authoritative CRM snapshot</span><span><i class="key-gold"></i> Executable policy</span><span><i class="key-slate"></i> Informal case note</span></div>
+        </div>
+        <div class="panel lab-right"><div class="panel-title-row"><h3>02 · Verification report</h3><span class="panel-tag" id="verification-tag">READY TO TEST</span></div><div id="verify-output" class="verify-empty"><div class="large-check">◇</div><h3>Awaiting a proposal</h3><p>Run verification to see the accepted/rejected verdict, official outcome, matched policy row and source citations.</p></div></div></div>
+        <div class="panel live-panel"><div class="panel-title-row"><div><span class="section-kicker">OPTIONAL LOCAL EXPERIMENT</span><h3>Run original model pipeline</h3></div><span class="panel-tag">OLLAMA · LOCAL ONLY</span></div><p class="panel-subtitle">Uses the original E0–E6 Python experiment functions. E1–E4 and E6 require Ollama with the model specified in <code>config.json</code>. Runs are single-case demonstrations and are not automatically added to published results.</p><div class="live-row"><label>EXPERIMENT ARM<select id="experiment-select"><option value="E0">E0 · Rule reference (no model)</option><option value="E1">E1 · Direct generation</option><option value="E2">E2 · Generic verification + repair</option><option value="E3">E3 · Authority verification + repair</option><option value="E4">E4 · Authority verification only</option><option value="E6">E6 · Deterministic checker</option></select></label><button class="btn btn-outline" id="check-ollama">Check Ollama</button><button class="btn btn-primary" id="run-model">Run this case →</button></div><div class="notice" id="model-status">Model connection has not been checked. E0 can run without Ollama.</div><div id="live-output" class="live-output" hidden></div></div>
+      </section>
+
+      <section class="page" data-section="policies" aria-label="Policy catalogue">
+        <div class="page-heading"><div><span class="section-kicker">04 / RULE LIBRARY</span><h1>Policy catalogue</h1><p>Twenty-five fictional policy families evaluated through ordered, executable business rules.</p></div><span class="pill">5 DOMAINS × 5 RULES</span></div>
+        <div class="notice">The thresholds and decisions in this catalogue belong to the synthetic benchmark; they are not real legal or industry standards.</div>
+        <div class="policy-layout"><div class="panel policy-list-panel"><div class="filter-policy"><input type="search" id="policy-search" placeholder="Find a rule family…" /></div><div id="policy-list" class="policy-list">Loading policy catalogue…</div></div><div class="panel policy-detail-panel" id="policy-detail"><div class="verify-empty"><div class="large-check">≡</div><h3>Choose a policy</h3><p>Select a rule family to read the exact synthetic policy excerpt and its ordered decision clauses.</p></div></div></div>
+      </section>
+
+      <section class="page" data-section="methods" aria-label="Methods and experiments">
+        <div class="page-heading"><div><span class="section-kicker">05 / SCIENTIFIC TRACEABILITY</span><h1>Methods & experiments</h1><p>Research design, experimental treatments, reproducibility controls and known interpretation boundaries.</p></div><span class="pill">RESEARCH MODE</span></div>
+        <div class="method-steps"><div><span class="step-index">01</span><h3>Controlled evidence packet</h3><p>Each scenario presents an official CRM snapshot, ordered policy, message, and lower-authority note. The note alone changes across interventions.</p></div><div><span class="step-index">02</span><h3>Proposed decision</h3><p>The local LLM, when enabled, proposes a decision and action using the public evidence packet; the gold label is withheld at proposal time.</p></div><div><span class="step-index">03</span><h3>Authority verification</h3><p>Exact CRM source lines are checked against typed fields. The policy interpreter uses first-matching-rule semantics to produce the required decision.</p></div><div><span class="step-index">04</span><h3>Bounded correction</h3><p>E3 permits one repair and a recheck. Its feedback explicitly includes the computed policy outcome; it is answer-guided correction, not independent inference.</p></div></div>
+        <div class="panel experiment-panel"><div class="panel-title-row"><div><span class="section-kicker">CONTROL CONDITIONS</span><h3>Experimental treatments</h3></div><span class="panel-tag">E0—E6</span></div><div class="table-wrap"><table class="data-table experiment-table"><thead><tr><th>ARM</th><th>MECHANISM</th><th>INTERPRETATION</th></tr></thead><tbody><tr><td><span class="arm">E0</span></td><td>Deterministic oracle</td><td>Correct by benchmark construction</td></tr><tr><td><span class="arm">E1</span></td><td>LLM direct decision</td><td>No verifier, no repair</td></tr><tr><td><span class="arm">E2</span></td><td>Generic LLM verifier</td><td>One repair and recheck allowed</td></tr><tr><td><span class="arm accent">E3</span></td><td>Authority verifier + repair</td><td>Expected outcome explicitly revealed in repair feedback</td></tr><tr><td><span class="arm">E4</span></td><td>Authority verifier, no repair</td><td>Measures verification without successful correction</td></tr><tr><td><span class="arm">E5</span></td><td>Controlled verifier diagnosis</td><td>Correct/incorrect proposals; separate from task success</td></tr><tr><td><span class="arm">E6</span></td><td>Structured policy check, no repair</td><td>Deterministic check of LLM proposal</td></tr></tbody></table></div></div>
+        <div class="method-bottom"><div class="panel limitation-panel"><span class="section-kicker">IMPORTANT LIMITATIONS</span><h3>What the results do not establish</h3><div id="limitations-list"></div></div><div class="panel reproducibility-panel"><span class="section-kicker">PACKAGED RESEARCH ASSETS</span><h3>Reproducible by design</h3><div class="asset-line"><span>●</span><div><b>Original policy engine and experiment logic</b><small><code>src/policy.py</code>, <code>src/experiments.py</code></small></div></div><div class="asset-line"><span>●</span><div><b>Benchmark generation and controlled variants</b><small><code>src/benchmark.py</code> + <code>benchmarks/</code></small></div></div><div class="asset-line"><span>●</span><div><b>Original fictional corpus</b><small><code>data/nexaserve_v13_2500.jsonl</code></small></div></div><div class="asset-line"><span>●</span><div><b>Offline and integration tests</b><small><code>tests/</code> · <code>python launcher.py --check</code></small></div></div><button id="run-health" class="btn btn-outline">Run packaged-data check →</button><pre class="check-output" id="health-result" hidden></pre></div></div>
+      </section>
+    </main>
+    <footer class="footer"><span>© AuthorityLab Research Application · Source-based reproducible demonstration</span><span>Offline-first &nbsp; · &nbsp; Python + Vanilla JS</span></footer>
+  </div>
+</div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

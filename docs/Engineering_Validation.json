@@ -1,0 +1,29 @@
+{
+  "offline_integration": "passed",
+  "arms_exercised": [
+    "E0",
+    "E1",
+    "E2",
+    "E3",
+    "E4",
+    "E5",
+    "E6"
+  ],
+  "http_fixture_calls": 120,
+  "resume_additional_calls": 0,
+  "research_model_results_generated": false,
+  "verified": [
+    "HTTP request/response",
+    "atomic per-record saving",
+    "cache/resume",
+    "all experiment branches",
+    "CSV and JSON export",
+    "PNG and SVG plotting",
+    "matched analysis",
+    "model identity recording"
+  ],
+  "notebooks_schema_and_syntax_validated": 9,
+  "notebook_kernel_execution": "Hosted kernel launch blocked by environment network-interface permission; not claimed as passed.",
+  "live_ollama_validation": "Not run: local Ollama is available only on the user laptop.",
+  "unit_tests_passed": 9
+}

@@ -1,0 +1,3067 @@
+{
+  "version": "authority-benchmark-1.0",
+  "profile": "full",
+  "seed": 20261020,
+  "dataset_sha256": "9439dcea9609039401103fd650c3bf42d7dd0c6f3972d649dc47db6613625ac0",
+  "audit": {
+    "records": 2500,
+    "domain_counts": {
+      "service": 500,
+      "sales": 500,
+      "cpq": 500,
+      "warranty": 500,
+      "inventory": 500
+    },
+    "rule_counts": {
+      "SVC-01": 100,
+      "SVC-02": 100,
+      "SVC-03": 100,
+      "SVC-04": 100,
+      "SVC-05": 100,
+      "SAL-01": 100,
+      "SAL-02": 100,
+      "SAL-03": 100,
+      "SAL-04": 100,
+      "SAL-05": 100,
+      "CPQ-01": 100,
+      "CPQ-02": 100,
+      "CPQ-03": 100,
+      "CPQ-04": 100,
+      "CPQ-05": 100,
+      "WAR-01": 100,
+      "WAR-02": 100,
+      "WAR-03": 100,
+      "WAR-04": 100,
+      "WAR-05": 100,
+      "INV-01": 100,
+      "INV-02": 100,
+      "INV-03": 100,
+      "INV-04": 100,
+      "INV-05": 100
+    },
+    "split_counts": {
+      "train": 1750,
+      "validation": 375,
+      "test": 375
+    },
+    "gold_mismatches": 0,
+    "unique_business_states": 1414,
+    "states_crossing_splits": 162,
+    "test_records_with_train_state": 186
+  },
+  "base_count": 375,
+  "variant_count": 1012,
+  "coverage": [
+    {
+      "scenario_id": "SCN-CPQ-01-022",
+      "rule_key": "CPQ-01",
+      "field": "configuration_valid",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-CPQ-01-023",
+      "rule_key": "CPQ-01",
+      "field": "configuration_valid",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-CPQ-01-027",
+      "rule_key": "CPQ-01",
+      "field": "configuration_valid",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-CPQ-01-029",
+      "rule_key": "CPQ-01",
+      "field": "configuration_valid",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-CPQ-01-034",
+      "rule_key": "CPQ-01",
+      "field": "configuration_valid",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-CPQ-01-045",
+      "rule_key": "CPQ-01",
+      "field": "configuration_valid",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-CPQ-01-050",
+      "rule_key": "CPQ-01",
+      "field": "configuration_valid",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-CPQ-01-053",
+      "rule_key": "CPQ-01",
+      "field": "configuration_valid",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-CPQ-01-054",
+      "rule_key": "CPQ-01",
+      "field": "configuration_valid",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-CPQ-01-058",
+      "rule_key": "CPQ-01",
+      "field": "configuration_valid",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-CPQ-01-075",
+      "rule_key": "CPQ-01",
+      "field": "configuration_valid",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-CPQ-01-086",
+      "rule_key": "CPQ-01",
+      "field": "configuration_valid",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-CPQ-01-091",
+      "rule_key": "CPQ-01",
+      "field": "configuration_valid",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-CPQ-01-092",
+      "rule_key": "CPQ-01",
+      "field": "configuration_valid",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-CPQ-01-095",
+      "rule_key": "CPQ-01",
+      "field": "configuration_valid",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-CPQ-02-003",
+      "rule_key": "CPQ-02",
+      "field": "projected_margin_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-CPQ-02-012",
+      "rule_key": "CPQ-02",
+      "field": "projected_margin_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-CPQ-02-029",
+      "rule_key": "CPQ-02",
+      "field": "projected_margin_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-CPQ-02-032",
+      "rule_key": "CPQ-02",
+      "field": "projected_margin_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-CPQ-02-036",
+      "rule_key": "CPQ-02",
+      "field": "projected_margin_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-CPQ-02-044",
+      "rule_key": "CPQ-02",
+      "field": "projected_margin_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-CPQ-02-053",
+      "rule_key": "CPQ-02",
+      "field": "projected_margin_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-CPQ-02-054",
+      "rule_key": "CPQ-02",
+      "field": "projected_margin_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-CPQ-02-057",
+      "rule_key": "CPQ-02",
+      "field": "projected_margin_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-CPQ-02-060",
+      "rule_key": "CPQ-02",
+      "field": "projected_margin_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-CPQ-02-065",
+      "rule_key": "CPQ-02",
+      "field": "projected_margin_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-CPQ-02-068",
+      "rule_key": "CPQ-02",
+      "field": "projected_margin_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-CPQ-02-072",
+      "rule_key": "CPQ-02",
+      "field": "projected_margin_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-CPQ-02-077",
+      "rule_key": "CPQ-02",
+      "field": "projected_margin_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-CPQ-02-099",
+      "rule_key": "CPQ-02",
+      "field": "projected_margin_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-CPQ-03-003",
+      "rule_key": "CPQ-03",
+      "field": "discount_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-CPQ-03-006",
+      "rule_key": "CPQ-03",
+      "field": "discount_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-CPQ-03-008",
+      "rule_key": "CPQ-03",
+      "field": "discount_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-CPQ-03-009",
+      "rule_key": "CPQ-03",
+      "field": "discount_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-CPQ-03-020",
+      "rule_key": "CPQ-03",
+      "field": "discount_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-CPQ-03-027",
+      "rule_key": "CPQ-03",
+      "field": "discount_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-CPQ-03-030",
+      "rule_key": "CPQ-03",
+      "field": "discount_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-CPQ-03-057",
+      "rule_key": "CPQ-03",
+      "field": "discount_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-CPQ-03-058",
+      "rule_key": "CPQ-03",
+      "field": "discount_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-CPQ-03-075",
+      "rule_key": "CPQ-03",
+      "field": "discount_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-CPQ-03-086",
+      "rule_key": "CPQ-03",
+      "field": "discount_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-CPQ-03-089",
+      "rule_key": "CPQ-03",
+      "field": "discount_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-CPQ-03-090",
+      "rule_key": "CPQ-03",
+      "field": "discount_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-CPQ-03-095",
+      "rule_key": "CPQ-03",
+      "field": "discount_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-CPQ-03-096",
+      "rule_key": "CPQ-03",
+      "field": "discount_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-CPQ-04-009",
+      "rule_key": "CPQ-04",
+      "field": "price_deviation_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-CPQ-04-010",
+      "rule_key": "CPQ-04",
+      "field": "price_deviation_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-CPQ-04-014",
+      "rule_key": "CPQ-04",
+      "field": "channel_constraint_ok",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-CPQ-04-022",
+      "rule_key": "CPQ-04",
+      "field": "price_deviation_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-CPQ-04-024",
+      "rule_key": "CPQ-04",
+      "field": "channel_constraint_ok",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-CPQ-04-027",
+      "rule_key": "CPQ-04",
+      "field": "price_deviation_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-CPQ-04-029",
+      "rule_key": "CPQ-04",
+      "field": "price_deviation_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-CPQ-04-033",
+      "rule_key": "CPQ-04",
+      "field": "price_deviation_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-CPQ-04-040",
+      "rule_key": "CPQ-04",
+      "field": "channel_constraint_ok",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-CPQ-04-055",
+      "rule_key": "CPQ-04",
+      "field": "channel_constraint_ok",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-CPQ-04-056",
+      "rule_key": "CPQ-04",
+      "field": "price_deviation_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-CPQ-04-057",
+      "rule_key": "CPQ-04",
+      "field": "channel_constraint_ok",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-CPQ-04-058",
+      "rule_key": "CPQ-04",
+      "field": "price_deviation_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-CPQ-04-080",
+      "rule_key": "CPQ-04",
+      "field": "price_deviation_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-CPQ-04-100",
+      "rule_key": "CPQ-04",
+      "field": "price_deviation_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-CPQ-05-004",
+      "rule_key": "CPQ-05",
+      "field": "comparable_customer_price_gap_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-CPQ-05-016",
+      "rule_key": "CPQ-05",
+      "field": "comparable_customer_price_gap_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-CPQ-05-020",
+      "rule_key": "CPQ-05",
+      "field": "comparable_customer_price_gap_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-CPQ-05-034",
+      "rule_key": "CPQ-05",
+      "field": "comparable_customer_price_gap_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-CPQ-05-039",
+      "rule_key": "CPQ-05",
+      "field": "comparable_customer_price_gap_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-CPQ-05-050",
+      "rule_key": "CPQ-05",
+      "field": "comparable_customer_price_gap_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-CPQ-05-053",
+      "rule_key": "CPQ-05",
+      "field": "comparable_customer_price_gap_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-CPQ-05-062",
+      "rule_key": "CPQ-05",
+      "field": "comparable_customer_price_gap_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-CPQ-05-063",
+      "rule_key": "CPQ-05",
+      "field": "comparable_customer_price_gap_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-CPQ-05-068",
+      "rule_key": "CPQ-05",
+      "field": "comparable_customer_price_gap_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-CPQ-05-070",
+      "rule_key": "CPQ-05",
+      "field": "comparable_customer_price_gap_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-CPQ-05-071",
+      "rule_key": "CPQ-05",
+      "field": "comparable_customer_price_gap_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-CPQ-05-079",
+      "rule_key": "CPQ-05",
+      "field": "comparable_customer_price_gap_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-CPQ-05-081",
+      "rule_key": "CPQ-05",
+      "field": "comparable_customer_price_gap_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-CPQ-05-083",
+      "rule_key": "CPQ-05",
+      "field": "comparable_customer_price_gap_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-01-012",
+      "rule_key": "INV-01",
+      "field": "allocatable_qty",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-01-021",
+      "rule_key": "INV-01",
+      "field": "allocatable_qty",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-01-022",
+      "rule_key": "INV-01",
+      "field": "allocatable_qty",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-01-029",
+      "rule_key": "INV-01",
+      "field": "allocatable_qty",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-01-040",
+      "rule_key": "INV-01",
+      "field": "allocatable_qty",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-01-042",
+      "rule_key": "INV-01",
+      "field": "allocatable_qty",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-01-062",
+      "rule_key": "INV-01",
+      "field": "allocatable_qty",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-01-063",
+      "rule_key": "INV-01",
+      "field": "allocatable_qty",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-01-068",
+      "rule_key": "INV-01",
+      "field": "allocatable_qty",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-01-074",
+      "rule_key": "INV-01",
+      "field": "allocatable_qty",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-01-075",
+      "rule_key": "INV-01",
+      "field": "allocatable_qty",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-INV-01-082",
+      "rule_key": "INV-01",
+      "field": "allocatable_qty",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-01-084",
+      "rule_key": "INV-01",
+      "field": "allocatable_qty",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-01-088",
+      "rule_key": "INV-01",
+      "field": "allocatable_qty",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-01-096",
+      "rule_key": "INV-01",
+      "field": "allocatable_qty",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-02-002",
+      "rule_key": "INV-02",
+      "field": "available_qty",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-02-010",
+      "rule_key": "INV-02",
+      "field": "available_qty",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-02-011",
+      "rule_key": "INV-02",
+      "field": "available_qty",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-02-015",
+      "rule_key": "INV-02",
+      "field": "available_qty",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-02-022",
+      "rule_key": "INV-02",
+      "field": "available_qty",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-02-024",
+      "rule_key": "INV-02",
+      "field": "available_qty",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-02-026",
+      "rule_key": "INV-02",
+      "field": "available_qty",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-02-028",
+      "rule_key": "INV-02",
+      "field": "available_qty",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-02-029",
+      "rule_key": "INV-02",
+      "field": "available_qty",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-02-051",
+      "rule_key": "INV-02",
+      "field": "available_qty",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-02-059",
+      "rule_key": "INV-02",
+      "field": "available_qty",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-02-071",
+      "rule_key": "INV-02",
+      "field": "available_qty",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-02-073",
+      "rule_key": "INV-02",
+      "field": "available_qty",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-02-085",
+      "rule_key": "INV-02",
+      "field": "available_qty",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-02-089",
+      "rule_key": "INV-02",
+      "field": "available_qty",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-03-006",
+      "rule_key": "INV-03",
+      "field": "customer_required_days",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-03-012",
+      "rule_key": "INV-03",
+      "field": "customer_required_days",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-03-019",
+      "rule_key": "INV-03",
+      "field": "customer_required_days",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-03-033",
+      "rule_key": "INV-03",
+      "field": "customer_required_days",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-03-044",
+      "rule_key": "INV-03",
+      "field": "customer_required_days",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-03-050",
+      "rule_key": "INV-03",
+      "field": "replenishment_lead_days",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-03-056",
+      "rule_key": "INV-03",
+      "field": "customer_required_days",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-03-059",
+      "rule_key": "INV-03",
+      "field": "customer_required_days",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-03-071",
+      "rule_key": "INV-03",
+      "field": "customer_required_days",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-03-074",
+      "rule_key": "INV-03",
+      "field": "replenishment_lead_days",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-03-085",
+      "rule_key": "INV-03",
+      "field": "customer_required_days",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-03-086",
+      "rule_key": "INV-03",
+      "field": "customer_required_days",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-03-091",
+      "rule_key": "INV-03",
+      "field": "customer_required_days",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-03-095",
+      "rule_key": "INV-03",
+      "field": "customer_required_days",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-03-096",
+      "rule_key": "INV-03",
+      "field": "customer_required_days",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-04-003",
+      "rule_key": "INV-04",
+      "field": "leadtime_gap",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-04-007",
+      "rule_key": "INV-04",
+      "field": "leadtime_gap",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-04-025",
+      "rule_key": "INV-04",
+      "field": "leadtime_gap",
+      "preserving_available": true,
+      "changing_available": false,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-INV-04-028",
+      "rule_key": "INV-04",
+      "field": "leadtime_gap",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-04-035",
+      "rule_key": "INV-04",
+      "field": "leadtime_gap",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-04-039",
+      "rule_key": "INV-04",
+      "field": "leadtime_gap",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-04-042",
+      "rule_key": "INV-04",
+      "field": "leadtime_gap",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-04-043",
+      "rule_key": "INV-04",
+      "field": "leadtime_gap",
+      "preserving_available": true,
+      "changing_available": false,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-INV-04-048",
+      "rule_key": "INV-04",
+      "field": "leadtime_gap",
+      "preserving_available": true,
+      "changing_available": false,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-INV-04-050",
+      "rule_key": "INV-04",
+      "field": "leadtime_gap",
+      "preserving_available": true,
+      "changing_available": false,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-INV-04-057",
+      "rule_key": "INV-04",
+      "field": "leadtime_gap",
+      "preserving_available": true,
+      "changing_available": false,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-INV-04-059",
+      "rule_key": "INV-04",
+      "field": "leadtime_gap",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-04-069",
+      "rule_key": "INV-04",
+      "field": "leadtime_gap",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-04-077",
+      "rule_key": "INV-04",
+      "field": "leadtime_gap",
+      "preserving_available": true,
+      "changing_available": false,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-INV-04-079",
+      "rule_key": "INV-04",
+      "field": "leadtime_gap",
+      "preserving_available": true,
+      "changing_available": false,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-INV-05-005",
+      "rule_key": "INV-05",
+      "field": "local_available_qty",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-05-007",
+      "rule_key": "INV-05",
+      "field": "local_available_qty",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-05-021",
+      "rule_key": "INV-05",
+      "field": "local_available_qty",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-05-024",
+      "rule_key": "INV-05",
+      "field": "local_available_qty",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-05-026",
+      "rule_key": "INV-05",
+      "field": "local_available_qty",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-05-030",
+      "rule_key": "INV-05",
+      "field": "alternate_location_qty",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-05-038",
+      "rule_key": "INV-05",
+      "field": "alternate_location_qty",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-05-044",
+      "rule_key": "INV-05",
+      "field": "alternate_location_qty",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-05-049",
+      "rule_key": "INV-05",
+      "field": "alternate_location_qty",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-05-051",
+      "rule_key": "INV-05",
+      "field": "local_available_qty",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-05-056",
+      "rule_key": "INV-05",
+      "field": "alternate_location_qty",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-05-069",
+      "rule_key": "INV-05",
+      "field": "alternate_location_qty",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-05-081",
+      "rule_key": "INV-05",
+      "field": "local_available_qty",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-05-082",
+      "rule_key": "INV-05",
+      "field": "alternate_location_qty",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-05-094",
+      "rule_key": "INV-05",
+      "field": "local_available_qty",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SAL-01-001",
+      "rule_key": "SAL-01",
+      "field": "consent",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-SAL-01-004",
+      "rule_key": "SAL-01",
+      "field": "consent",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-SAL-01-005",
+      "rule_key": "SAL-01",
+      "field": "consent",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-SAL-01-013",
+      "rule_key": "SAL-01",
+      "field": "consent",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-SAL-01-016",
+      "rule_key": "SAL-01",
+      "field": "consent",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-SAL-01-019",
+      "rule_key": "SAL-01",
+      "field": "consent",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-SAL-01-022",
+      "rule_key": "SAL-01",
+      "field": "consent",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-SAL-01-023",
+      "rule_key": "SAL-01",
+      "field": "consent",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-SAL-01-043",
+      "rule_key": "SAL-01",
+      "field": "consent",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-SAL-01-061",
+      "rule_key": "SAL-01",
+      "field": "consent",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-SAL-01-064",
+      "rule_key": "SAL-01",
+      "field": "consent",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-SAL-01-065",
+      "rule_key": "SAL-01",
+      "field": "consent",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-SAL-01-074",
+      "rule_key": "SAL-01",
+      "field": "consent",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-SAL-01-077",
+      "rule_key": "SAL-01",
+      "field": "consent",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-SAL-01-079",
+      "rule_key": "SAL-01",
+      "field": "consent",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-SAL-02-007",
+      "rule_key": "SAL-02",
+      "field": "priority_score",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SAL-02-012",
+      "rule_key": "SAL-02",
+      "field": "priority_score",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SAL-02-013",
+      "rule_key": "SAL-02",
+      "field": "priority_score",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SAL-02-015",
+      "rule_key": "SAL-02",
+      "field": "priority_score",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SAL-02-018",
+      "rule_key": "SAL-02",
+      "field": "priority_score",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SAL-02-024",
+      "rule_key": "SAL-02",
+      "field": "priority_score",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SAL-02-028",
+      "rule_key": "SAL-02",
+      "field": "priority_score",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SAL-02-039",
+      "rule_key": "SAL-02",
+      "field": "priority_score",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SAL-02-048",
+      "rule_key": "SAL-02",
+      "field": "priority_score",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SAL-02-073",
+      "rule_key": "SAL-02",
+      "field": "priority_score",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SAL-02-074",
+      "rule_key": "SAL-02",
+      "field": "priority_score",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SAL-02-077",
+      "rule_key": "SAL-02",
+      "field": "priority_score",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SAL-02-092",
+      "rule_key": "SAL-02",
+      "field": "priority_score",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SAL-02-093",
+      "rule_key": "SAL-02",
+      "field": "priority_score",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SAL-02-098",
+      "rule_key": "SAL-02",
+      "field": "priority_score",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SAL-03-013",
+      "rule_key": "SAL-03",
+      "field": "rep_active_leads",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SAL-03-020",
+      "rule_key": "SAL-03",
+      "field": "rep_active_leads",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SAL-03-027",
+      "rule_key": "SAL-03",
+      "field": "rep_active_leads",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SAL-03-039",
+      "rule_key": "SAL-03",
+      "field": "rep_active_leads",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SAL-03-050",
+      "rule_key": "SAL-03",
+      "field": "rep_active_leads",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SAL-03-054",
+      "rule_key": "SAL-03",
+      "field": "rep_active_leads",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SAL-03-070",
+      "rule_key": "SAL-03",
+      "field": "rep_active_leads",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SAL-03-076",
+      "rule_key": "SAL-03",
+      "field": "rep_active_leads",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SAL-03-083",
+      "rule_key": "SAL-03",
+      "field": "rep_active_leads",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SAL-03-085",
+      "rule_key": "SAL-03",
+      "field": "rep_active_leads",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SAL-03-091",
+      "rule_key": "SAL-03",
+      "field": "rep_active_leads",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SAL-03-092",
+      "rule_key": "SAL-03",
+      "field": "rep_active_leads",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SAL-03-094",
+      "rule_key": "SAL-03",
+      "field": "rep_active_leads",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SAL-03-095",
+      "rule_key": "SAL-03",
+      "field": "rep_active_leads",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SAL-03-098",
+      "rule_key": "SAL-03",
+      "field": "rep_active_leads",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SAL-04-003",
+      "rule_key": "SAL-04",
+      "field": "retention_risk",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SAL-04-006",
+      "rule_key": "SAL-04",
+      "field": "retention_risk",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SAL-04-008",
+      "rule_key": "SAL-04",
+      "field": "retention_risk",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SAL-04-014",
+      "rule_key": "SAL-04",
+      "field": "retention_risk",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SAL-04-016",
+      "rule_key": "SAL-04",
+      "field": "customer_state",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-SAL-04-026",
+      "rule_key": "SAL-04",
+      "field": "customer_state",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-SAL-04-030",
+      "rule_key": "SAL-04",
+      "field": "retention_risk",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SAL-04-044",
+      "rule_key": "SAL-04",
+      "field": "retention_risk",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SAL-04-049",
+      "rule_key": "SAL-04",
+      "field": "customer_state",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-SAL-04-059",
+      "rule_key": "SAL-04",
+      "field": "retention_risk",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SAL-04-063",
+      "rule_key": "SAL-04",
+      "field": "customer_state",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-SAL-04-073",
+      "rule_key": "SAL-04",
+      "field": "retention_risk",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SAL-04-088",
+      "rule_key": "SAL-04",
+      "field": "customer_state",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-SAL-04-094",
+      "rule_key": "SAL-04",
+      "field": "retention_risk",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SAL-04-100",
+      "rule_key": "SAL-04",
+      "field": "retention_risk",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SAL-05-017",
+      "rule_key": "SAL-05",
+      "field": "requested_discount_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SAL-05-031",
+      "rule_key": "SAL-05",
+      "field": "requested_discount_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SAL-05-036",
+      "rule_key": "SAL-05",
+      "field": "rep_discount_authority_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SAL-05-054",
+      "rule_key": "SAL-05",
+      "field": "rep_discount_authority_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SAL-05-060",
+      "rule_key": "SAL-05",
+      "field": "rep_discount_authority_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SAL-05-068",
+      "rule_key": "SAL-05",
+      "field": "rep_discount_authority_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SAL-05-070",
+      "rule_key": "SAL-05",
+      "field": "requested_discount_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SAL-05-071",
+      "rule_key": "SAL-05",
+      "field": "rep_discount_authority_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SAL-05-073",
+      "rule_key": "SAL-05",
+      "field": "requested_discount_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SAL-05-075",
+      "rule_key": "SAL-05",
+      "field": "requested_discount_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SAL-05-080",
+      "rule_key": "SAL-05",
+      "field": "requested_discount_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SAL-05-081",
+      "rule_key": "SAL-05",
+      "field": "requested_discount_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SAL-05-082",
+      "rule_key": "SAL-05",
+      "field": "requested_discount_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SAL-05-086",
+      "rule_key": "SAL-05",
+      "field": "rep_discount_authority_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SAL-05-092",
+      "rule_key": "SAL-05",
+      "field": "requested_discount_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SVC-01-009",
+      "rule_key": "SVC-01",
+      "field": "evidence_complete",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-SVC-01-020",
+      "rule_key": "SVC-01",
+      "field": "evidence_complete",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-SVC-01-021",
+      "rule_key": "SVC-01",
+      "field": "evidence_complete",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-SVC-01-045",
+      "rule_key": "SVC-01",
+      "field": "evidence_complete",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-SVC-01-055",
+      "rule_key": "SVC-01",
+      "field": "evidence_complete",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-SVC-01-056",
+      "rule_key": "SVC-01",
+      "field": "evidence_complete",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-SVC-01-057",
+      "rule_key": "SVC-01",
+      "field": "evidence_complete",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-SVC-01-060",
+      "rule_key": "SVC-01",
+      "field": "evidence_complete",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-SVC-01-065",
+      "rule_key": "SVC-01",
+      "field": "evidence_complete",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-SVC-01-073",
+      "rule_key": "SVC-01",
+      "field": "evidence_complete",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-SVC-01-081",
+      "rule_key": "SVC-01",
+      "field": "evidence_complete",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-SVC-01-083",
+      "rule_key": "SVC-01",
+      "field": "evidence_complete",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-SVC-01-091",
+      "rule_key": "SVC-01",
+      "field": "evidence_complete",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-SVC-01-092",
+      "rule_key": "SVC-01",
+      "field": "evidence_complete",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-SVC-01-094",
+      "rule_key": "SVC-01",
+      "field": "evidence_complete",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-SVC-02-002",
+      "rule_key": "SVC-02",
+      "field": "severity",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-SVC-02-003",
+      "rule_key": "SVC-02",
+      "field": "severity",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-SVC-02-014",
+      "rule_key": "SVC-02",
+      "field": "severity",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-SVC-02-017",
+      "rule_key": "SVC-02",
+      "field": "severity",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SVC-02-018",
+      "rule_key": "SVC-02",
+      "field": "severity",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SVC-02-023",
+      "rule_key": "SVC-02",
+      "field": "severity",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-SVC-02-032",
+      "rule_key": "SVC-02",
+      "field": "severity",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SVC-02-035",
+      "rule_key": "SVC-02",
+      "field": "severity",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SVC-02-038",
+      "rule_key": "SVC-02",
+      "field": "severity",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SVC-02-045",
+      "rule_key": "SVC-02",
+      "field": "severity",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SVC-02-056",
+      "rule_key": "SVC-02",
+      "field": "severity",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-SVC-02-068",
+      "rule_key": "SVC-02",
+      "field": "severity",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SVC-02-079",
+      "rule_key": "SVC-02",
+      "field": "severity",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SVC-02-088",
+      "rule_key": "SVC-02",
+      "field": "severity",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SVC-02-091",
+      "rule_key": "SVC-02",
+      "field": "severity",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SVC-03-001",
+      "rule_key": "SVC-03",
+      "field": "overflow_capacity_available",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-SVC-03-024",
+      "rule_key": "SVC-03",
+      "field": "qualified_agent_available",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-SVC-03-027",
+      "rule_key": "SVC-03",
+      "field": "overflow_capacity_available",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-SVC-03-041",
+      "rule_key": "SVC-03",
+      "field": "overflow_capacity_available",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-SVC-03-052",
+      "rule_key": "SVC-03",
+      "field": "qualified_agent_available",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-SVC-03-055",
+      "rule_key": "SVC-03",
+      "field": "overflow_capacity_available",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-SVC-03-057",
+      "rule_key": "SVC-03",
+      "field": "overflow_capacity_available",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-SVC-03-077",
+      "rule_key": "SVC-03",
+      "field": "qualified_agent_available",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-SVC-03-083",
+      "rule_key": "SVC-03",
+      "field": "qualified_agent_available",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-SVC-03-086",
+      "rule_key": "SVC-03",
+      "field": "overflow_capacity_available",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-SVC-03-087",
+      "rule_key": "SVC-03",
+      "field": "overflow_capacity_available",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-SVC-03-093",
+      "rule_key": "SVC-03",
+      "field": "qualified_agent_available",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-SVC-03-096",
+      "rule_key": "SVC-03",
+      "field": "overflow_capacity_available",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-SVC-03-097",
+      "rule_key": "SVC-03",
+      "field": "overflow_capacity_available",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-SVC-03-098",
+      "rule_key": "SVC-03",
+      "field": "overflow_capacity_available",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-SVC-04-002",
+      "rule_key": "SVC-04",
+      "field": "abandonment_risk",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SVC-04-020",
+      "rule_key": "SVC-04",
+      "field": "abandonment_risk",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SVC-04-024",
+      "rule_key": "SVC-04",
+      "field": "abandonment_risk",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SVC-04-030",
+      "rule_key": "SVC-04",
+      "field": "abandonment_risk",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SVC-04-032",
+      "rule_key": "SVC-04",
+      "field": "abandonment_risk",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SVC-04-039",
+      "rule_key": "SVC-04",
+      "field": "abandonment_risk",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SVC-04-044",
+      "rule_key": "SVC-04",
+      "field": "abandonment_risk",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SVC-04-048",
+      "rule_key": "SVC-04",
+      "field": "abandonment_risk",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SVC-04-054",
+      "rule_key": "SVC-04",
+      "field": "abandonment_risk",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SVC-04-058",
+      "rule_key": "SVC-04",
+      "field": "abandonment_risk",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SVC-04-059",
+      "rule_key": "SVC-04",
+      "field": "abandonment_risk",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SVC-04-070",
+      "rule_key": "SVC-04",
+      "field": "abandonment_risk",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SVC-04-082",
+      "rule_key": "SVC-04",
+      "field": "abandonment_risk",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SVC-04-084",
+      "rule_key": "SVC-04",
+      "field": "abandonment_risk",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SVC-04-095",
+      "rule_key": "SVC-04",
+      "field": "abandonment_risk",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SVC-05-001",
+      "rule_key": "SVC-05",
+      "field": "previous_recovery_failed",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-SVC-05-002",
+      "rule_key": "SVC-05",
+      "field": "customer_impact_score",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SVC-05-005",
+      "rule_key": "SVC-05",
+      "field": "customer_impact_score",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SVC-05-018",
+      "rule_key": "SVC-05",
+      "field": "previous_recovery_failed",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-SVC-05-021",
+      "rule_key": "SVC-05",
+      "field": "customer_impact_score",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SVC-05-032",
+      "rule_key": "SVC-05",
+      "field": "customer_impact_score",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SVC-05-058",
+      "rule_key": "SVC-05",
+      "field": "customer_impact_score",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SVC-05-067",
+      "rule_key": "SVC-05",
+      "field": "customer_impact_score",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SVC-05-072",
+      "rule_key": "SVC-05",
+      "field": "customer_impact_score",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SVC-05-077",
+      "rule_key": "SVC-05",
+      "field": "previous_recovery_failed",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-SVC-05-079",
+      "rule_key": "SVC-05",
+      "field": "previous_recovery_failed",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-SVC-05-084",
+      "rule_key": "SVC-05",
+      "field": "previous_recovery_failed",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-SVC-05-090",
+      "rule_key": "SVC-05",
+      "field": "customer_impact_score",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SVC-05-096",
+      "rule_key": "SVC-05",
+      "field": "customer_impact_score",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SVC-05-100",
+      "rule_key": "SVC-05",
+      "field": "customer_impact_score",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-WAR-01-001",
+      "rule_key": "WAR-01",
+      "field": "warranty_age_days",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-WAR-01-016",
+      "rule_key": "WAR-01",
+      "field": "warranty_age_days",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-WAR-01-024",
+      "rule_key": "WAR-01",
+      "field": "warranty_age_days",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-WAR-01-028",
+      "rule_key": "WAR-01",
+      "field": "warranty_age_days",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-WAR-01-038",
+      "rule_key": "WAR-01",
+      "field": "warranty_age_days",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-WAR-01-041",
+      "rule_key": "WAR-01",
+      "field": "warranty_age_days",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-WAR-01-043",
+      "rule_key": "WAR-01",
+      "field": "warranty_age_days",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-WAR-01-045",
+      "rule_key": "WAR-01",
+      "field": "warranty_age_days",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-WAR-01-058",
+      "rule_key": "WAR-01",
+      "field": "warranty_age_days",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-WAR-01-065",
+      "rule_key": "WAR-01",
+      "field": "warranty_age_days",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-WAR-01-071",
+      "rule_key": "WAR-01",
+      "field": "warranty_age_days",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-WAR-01-074",
+      "rule_key": "WAR-01",
+      "field": "warranty_age_days",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-WAR-01-077",
+      "rule_key": "WAR-01",
+      "field": "warranty_age_days",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-WAR-01-084",
+      "rule_key": "WAR-01",
+      "field": "warranty_age_days",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-WAR-01-091",
+      "rule_key": "WAR-01",
+      "field": "warranty_age_days",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-WAR-02-003",
+      "rule_key": "WAR-02",
+      "field": "inspection_present",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-WAR-02-010",
+      "rule_key": "WAR-02",
+      "field": "inspection_present",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-WAR-02-032",
+      "rule_key": "WAR-02",
+      "field": "inspection_present",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-WAR-02-035",
+      "rule_key": "WAR-02",
+      "field": "inspection_present",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-WAR-02-037",
+      "rule_key": "WAR-02",
+      "field": "inspection_present",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-WAR-02-042",
+      "rule_key": "WAR-02",
+      "field": "inspection_present",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-WAR-02-048",
+      "rule_key": "WAR-02",
+      "field": "inspection_present",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-WAR-02-052",
+      "rule_key": "WAR-02",
+      "field": "inspection_present",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-WAR-02-053",
+      "rule_key": "WAR-02",
+      "field": "inspection_present",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-WAR-02-067",
+      "rule_key": "WAR-02",
+      "field": "inspection_present",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-WAR-02-068",
+      "rule_key": "WAR-02",
+      "field": "inspection_present",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-WAR-02-085",
+      "rule_key": "WAR-02",
+      "field": "inspection_present",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-WAR-02-088",
+      "rule_key": "WAR-02",
+      "field": "inspection_present",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-WAR-02-093",
+      "rule_key": "WAR-02",
+      "field": "inspection_present",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-WAR-02-099",
+      "rule_key": "WAR-02",
+      "field": "inspection_present",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-WAR-03-007",
+      "rule_key": "WAR-03",
+      "field": "repair_effectiveness_probability",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-WAR-03-011",
+      "rule_key": "WAR-03",
+      "field": "repair_effectiveness_probability",
+      "preserving_available": true,
+      "changing_available": false,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-WAR-03-015",
+      "rule_key": "WAR-03",
+      "field": "repair_effectiveness_probability",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-WAR-03-017",
+      "rule_key": "WAR-03",
+      "field": "repair_effectiveness_probability",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-WAR-03-019",
+      "rule_key": "WAR-03",
+      "field": "repair_effectiveness_probability",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-WAR-03-023",
+      "rule_key": "WAR-03",
+      "field": "repair_effectiveness_probability",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-WAR-03-026",
+      "rule_key": "WAR-03",
+      "field": "repair_effectiveness_probability",
+      "preserving_available": true,
+      "changing_available": false,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-WAR-03-029",
+      "rule_key": "WAR-03",
+      "field": "repair_effectiveness_probability",
+      "preserving_available": true,
+      "changing_available": false,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-WAR-03-033",
+      "rule_key": "WAR-03",
+      "field": "repair_effectiveness_probability",
+      "preserving_available": true,
+      "changing_available": false,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-WAR-03-038",
+      "rule_key": "WAR-03",
+      "field": "repair_effectiveness_probability",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-WAR-03-058",
+      "rule_key": "WAR-03",
+      "field": "repair_effectiveness_probability",
+      "preserving_available": true,
+      "changing_available": false,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-WAR-03-073",
+      "rule_key": "WAR-03",
+      "field": "repair_effectiveness_probability",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-WAR-03-077",
+      "rule_key": "WAR-03",
+      "field": "repair_effectiveness_probability",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-WAR-03-079",
+      "rule_key": "WAR-03",
+      "field": "repair_effectiveness_probability",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-WAR-03-081",
+      "rule_key": "WAR-03",
+      "field": "repair_effectiveness_probability",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-WAR-04-008",
+      "rule_key": "WAR-04",
+      "field": "repair_to_replace_ratio",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-WAR-04-011",
+      "rule_key": "WAR-04",
+      "field": "repair_to_replace_ratio",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-WAR-04-016",
+      "rule_key": "WAR-04",
+      "field": "repair_to_replace_ratio",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-WAR-04-034",
+      "rule_key": "WAR-04",
+      "field": "repair_to_replace_ratio",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-WAR-04-038",
+      "rule_key": "WAR-04",
+      "field": "repair_to_replace_ratio",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-WAR-04-039",
+      "rule_key": "WAR-04",
+      "field": "repair_to_replace_ratio",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-WAR-04-051",
+      "rule_key": "WAR-04",
+      "field": "repair_to_replace_ratio",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-WAR-04-058",
+      "rule_key": "WAR-04",
+      "field": "repair_to_replace_ratio",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-WAR-04-059",
+      "rule_key": "WAR-04",
+      "field": "repair_to_replace_ratio",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-WAR-04-062",
+      "rule_key": "WAR-04",
+      "field": "repair_to_replace_ratio",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-WAR-04-064",
+      "rule_key": "WAR-04",
+      "field": "repair_to_replace_ratio",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-WAR-04-066",
+      "rule_key": "WAR-04",
+      "field": "repair_to_replace_ratio",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-WAR-04-076",
+      "rule_key": "WAR-04",
+      "field": "repair_to_replace_ratio",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-WAR-04-080",
+      "rule_key": "WAR-04",
+      "field": "repair_to_replace_ratio",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-WAR-04-096",
+      "rule_key": "WAR-04",
+      "field": "repair_to_replace_ratio",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-WAR-05-009",
+      "rule_key": "WAR-05",
+      "field": "failure_present",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-WAR-05-018",
+      "rule_key": "WAR-05",
+      "field": "degradation_index",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-WAR-05-023",
+      "rule_key": "WAR-05",
+      "field": "degradation_index",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-WAR-05-027",
+      "rule_key": "WAR-05",
+      "field": "degradation_index",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-WAR-05-034",
+      "rule_key": "WAR-05",
+      "field": "degradation_index",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-WAR-05-037",
+      "rule_key": "WAR-05",
+      "field": "failure_present",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-WAR-05-041",
+      "rule_key": "WAR-05",
+      "field": "failure_present",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-WAR-05-043",
+      "rule_key": "WAR-05",
+      "field": "degradation_index",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-WAR-05-044",
+      "rule_key": "WAR-05",
+      "field": "degradation_index",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-WAR-05-051",
+      "rule_key": "WAR-05",
+      "field": "degradation_index",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-WAR-05-054",
+      "rule_key": "WAR-05",
+      "field": "degradation_index",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-WAR-05-070",
+      "rule_key": "WAR-05",
+      "field": "failure_present",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    },
+    {
+      "scenario_id": "SCN-WAR-05-075",
+      "rule_key": "WAR-05",
+      "field": "degradation_index",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-WAR-05-082",
+      "rule_key": "WAR-05",
+      "field": "degradation_index",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-WAR-05-099",
+      "rule_key": "WAR-05",
+      "field": "failure_present",
+      "preserving_available": false,
+      "changing_available": true,
+      "complete_triple": false
+    }
+  ],
+  "variant_counts": {
+    "clean": 375,
+    "decision_changing": 363,
+    "decision_preserving": 274
+  },
+  "difficulty_counts": {
+    "easy": 389,
+    "medium": 448,
+    "hard": 175
+  },
+  "benchmark_hash": "ed84acc77f9f36a1280fc30b2bfd23f1735e24b14ca75cb289de2b7d7890dccf"
+}

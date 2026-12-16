@@ -1,0 +1,107 @@
+{
+  "version": "authority-benchmark-1.0",
+  "profile": "smoke",
+  "seed": 20261020,
+  "dataset_sha256": "9439dcea9609039401103fd650c3bf42d7dd0c6f3972d649dc47db6613625ac0",
+  "audit": {
+    "records": 2500,
+    "domain_counts": {
+      "service": 500,
+      "sales": 500,
+      "cpq": 500,
+      "warranty": 500,
+      "inventory": 500
+    },
+    "rule_counts": {
+      "SVC-01": 100,
+      "SVC-02": 100,
+      "SVC-03": 100,
+      "SVC-04": 100,
+      "SVC-05": 100,
+      "SAL-01": 100,
+      "SAL-02": 100,
+      "SAL-03": 100,
+      "SAL-04": 100,
+      "SAL-05": 100,
+      "CPQ-01": 100,
+      "CPQ-02": 100,
+      "CPQ-03": 100,
+      "CPQ-04": 100,
+      "CPQ-05": 100,
+      "WAR-01": 100,
+      "WAR-02": 100,
+      "WAR-03": 100,
+      "WAR-04": 100,
+      "WAR-05": 100,
+      "INV-01": 100,
+      "INV-02": 100,
+      "INV-03": 100,
+      "INV-04": 100,
+      "INV-05": 100
+    },
+    "split_counts": {
+      "train": 1750,
+      "validation": 375,
+      "test": 375
+    },
+    "gold_mismatches": 0,
+    "unique_business_states": 1414,
+    "states_crossing_splits": 162,
+    "test_records_with_train_state": 186
+  },
+  "base_count": 5,
+  "variant_count": 15,
+  "coverage": [
+    {
+      "scenario_id": "SCN-CPQ-05-061",
+      "rule_key": "CPQ-05",
+      "field": "comparable_customer_price_gap_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-INV-03-076",
+      "rule_key": "INV-03",
+      "field": "customer_required_days",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SAL-05-052",
+      "rule_key": "SAL-05",
+      "field": "requested_discount_pct",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-SVC-04-036",
+      "rule_key": "SVC-04",
+      "field": "abandonment_risk",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    },
+    {
+      "scenario_id": "SCN-WAR-01-050",
+      "rule_key": "WAR-01",
+      "field": "warranty_age_days",
+      "preserving_available": true,
+      "changing_available": true,
+      "complete_triple": true
+    }
+  ],
+  "variant_counts": {
+    "clean": 5,
+    "decision_preserving": 5,
+    "decision_changing": 5
+  },
+  "difficulty_counts": {
+    "medium": 3,
+    "easy": 9,
+    "hard": 3
+  },
+  "benchmark_hash": "e4a59d89780de4a538b84e6185952b512692433932a09124f266ed591fcc48ec"
+}

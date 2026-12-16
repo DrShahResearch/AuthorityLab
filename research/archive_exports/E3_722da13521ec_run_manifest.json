@@ -1,0 +1,43 @@
+{
+  "version": "authority-experiments-1.2-source-span-fix",
+  "experiment": "E3",
+  "description": "Authority grounding and rule verification with one repair attempt",
+  "config": {
+    "profile": "smoke",
+    "model": "qwen3.5:9b",
+    "ollama_url": "http://localhost:11434",
+    "seed": 20261020,
+    "think": false,
+    "max_output_tokens": 768,
+    "short_output_tokens": 256,
+    "extraction_tokens": 768,
+    "context_tokens": 4096,
+    "timeout_seconds": 180,
+    "retries": 1,
+    "stop_after_errors": 3
+  },
+  "profile": "full",
+  "benchmark_hash": "ed84acc77f9f36a1280fc30b2bfd23f1735e24b14ca75cb289de2b7d7890dccf",
+  "source_hash": "4f4e8397567ef0149de3c27313d1f66a032ce2238d0ff705144d29886430d2d9",
+  "identity": {
+    "model_digest": "c97eb11d70b1acdc88af01eef566c1fe4f7fbe93eb1afc06871132f293ff425a",
+    "model_details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "qwen35",
+      "families": [
+        "qwen35",
+        "clip"
+      ],
+      "parameter_size": "9.7B",
+      "quantization_level": "Q4_K_M",
+      "context_length": 262144,
+      "embedding_length": 4096,
+      "runner": "llamacpp"
+    },
+    "model_size_bytes": 6603314868,
+    "ollama_version": "0.40.6"
+  },
+  "python": "3.12.10",
+  "platform": "Windows-11-10.0.26200-SP0"
+}

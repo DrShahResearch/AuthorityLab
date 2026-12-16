@@ -1,0 +1,7 @@
+id,name,planned,valid,correct,success_rate,description
+E0,Rule reference,1012,1012,1012,100.0,Deterministic policy oracle (not an independent LLM baseline)
+E1,Direct generation,1012,1002,883,87.25,LLM proposes decision and action; no verification
+E2,Generic + repair,1012,993,945,93.38,Generic LLM verification with one corrective attempt
+E3,Authority + repair,1012,1000,992,98.02,Authority-extraction and ordered policy checker with one ANSWER-BEARING repair
+E4,Authority only,1012,1002,875,86.46,Same authority-aware check without repair
+E6,Rule checker only,1012,1001,882,87.15,Structured policy check without repair

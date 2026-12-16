@@ -1,0 +1,14 @@
+{
+  "profile": "smoke",
+  "model": "qwen3.5:9b",
+  "ollama_url": "http://localhost:11434",
+  "seed": 20261020,
+  "think": false,
+  "max_output_tokens": 768,
+  "short_output_tokens": 256,
+  "extraction_tokens": 768,
+  "context_tokens": 4096,
+  "timeout_seconds": 180,
+  "retries": 1,
+  "stop_after_errors": 3
+}

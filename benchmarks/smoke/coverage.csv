@@ -1,0 +1,6 @@
+scenario_id,rule_key,field,preserving_available,changing_available,complete_triple
+SCN-CPQ-05-061,CPQ-05,comparable_customer_price_gap_pct,True,True,True
+SCN-INV-03-076,INV-03,customer_required_days,True,True,True
+SCN-SAL-05-052,SAL-05,requested_discount_pct,True,True,True
+SCN-SVC-04-036,SVC-04,abandonment_risk,True,True,True
+SCN-WAR-01-050,WAR-01,warranty_age_days,True,True,True

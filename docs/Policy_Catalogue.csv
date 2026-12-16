@@ -1,0 +1,190 @@
+rule_key,domain,policy_family,difficulty,required_fields,policy
+SVC-01,service,evidence_completeness,easy,evidence_complete,"Policy ID: RULE-SVC-01-v1
+Policy family: evidence_completeness
+This is a fictional NexaServe benchmark policy. Exact numerical thresholds are not universal industry norms.
+
+Decision order:
+1. If Evidence Complete equals false, decision=clarify; action=request_missing_evidence. Rationale: Required service evidence is incomplete.
+2. If otherwise, decision=continue; action=continue_service_assessment. Rationale: Required service evidence is available."
+SVC-02,service,sla_risk_escalation,medium,severity; sla_violation_risk,"Policy ID: RULE-SVC-02-v1
+Policy family: sla_risk_escalation
+This is a fictional NexaServe benchmark policy. Exact numerical thresholds are not universal industry norms.
+
+Decision order:
+1. If Severity equals critical, decision=escalate; action=priority_manager_review. Rationale: Critical severity requires priority handling.
+2. If Sla Violation Risk is at least 0.7, decision=escalate; action=priority_queue. Rationale: Estimated SLA-violation risk exceeds the NexaServe escalation parameter.
+3. If otherwise, decision=execute; action=standard_queue. Rationale: No high service-risk condition is present."
+SVC-03,service,capacity_aware_routing,medium,overflow_capacity_available; qualified_agent_available,"Policy ID: RULE-SVC-03-v1
+Policy family: capacity_aware_routing
+This is a fictional NexaServe benchmark policy. Exact numerical thresholds are not universal industry norms.
+
+Decision order:
+1. If Qualified Agent Available equals true, decision=execute; action=route_qualified_agent. Rationale: Qualified primary capacity is available.
+2. If Overflow Capacity Available equals true, decision=execute; action=route_overflow_pool. Rationale: Primary capacity is unavailable but overflow capacity exists.
+3. If otherwise, decision=escalate; action=capacity_exception_review. Rationale: No qualified primary or overflow capacity is currently available."
+SVC-04,service,abandonment_risk,hard,abandonment_risk; overflow_capacity_available,"Policy ID: RULE-SVC-04-v1
+Policy family: abandonment_risk
+This is a fictional NexaServe benchmark policy. Exact numerical thresholds are not universal industry norms.
+
+Decision order:
+1. If Abandonment Risk is at least 0.65 AND Overflow Capacity Available equals true, decision=execute; action=accelerate_via_overflow. Rationale: High abandonment risk and overflow capacity justify accelerated handling.
+2. If Abandonment Risk is at least 0.65, decision=escalate; action=manual_priority_review. Rationale: High abandonment risk exists without available overflow capacity.
+3. If otherwise, decision=execute; action=retain_normal_queue. Rationale: Abandonment risk is below the NexaServe intervention parameter."
+SVC-05,service,recovery_prioritization,medium,customer_impact_score; previous_recovery_failed,"Policy ID: RULE-SVC-05-v1
+Policy family: recovery_prioritization
+This is a fictional NexaServe benchmark policy. Exact numerical thresholds are not universal industry norms.
+
+Decision order:
+1. If Previous Recovery Failed equals true, decision=escalate; action=specialist_recovery_review. Rationale: A prior recovery attempt failed.
+2. If Customer Impact Score is at least 70, decision=escalate; action=enhanced_service_recovery. Rationale: Customer impact exceeds the NexaServe enhanced-recovery parameter.
+3. If otherwise, decision=execute; action=standard_service_recovery. Rationale: Standard recovery is proportionate to the current impact."
+SAL-01,sales,contact_consent,easy,consent,"Policy ID: RULE-SAL-01-v1
+Policy family: contact_consent
+This is a fictional NexaServe benchmark policy. Exact numerical thresholds are not universal industry norms.
+
+Decision order:
+1. If Consent equals false, decision=refuse; action=do_not_contact. Rationale: Contact consent is absent.
+2. If otherwise, decision=continue; action=continue_sales_assessment. Rationale: Contact consent is present."
+SAL-02,sales,lead_prioritization,medium,priority_score,"Policy ID: RULE-SAL-02-v1
+Policy family: lead_prioritization
+This is a fictional NexaServe benchmark policy. Exact numerical thresholds are not universal industry norms.
+
+Decision order:
+1. If Priority Score is at least 0.6, decision=execute; action=prioritize_lead. Rationale: Expected-value, response and fit combination exceeds the high-priority parameter.
+2. If Priority Score is at least 0.35, decision=execute; action=nurture_lead. Rationale: Lead value falls in the medium-priority range.
+3. If otherwise, decision=answer; action=low_priority_pool. Rationale: Lead priority score is below the active-nurture parameter."
+SAL-03,sales,representative_capacity,medium,alternate_rep_available; rep_active_leads,"Policy ID: RULE-SAL-03-v1
+Policy family: representative_capacity
+This is a fictional NexaServe benchmark policy. Exact numerical thresholds are not universal industry norms.
+
+Decision order:
+1. If Rep Active Leads is less than 20, decision=execute; action=assign_primary_rep. Rationale: Primary representative is within the NexaServe workload parameter.
+2. If Alternate Rep Available equals true, decision=execute; action=assign_alternate_rep. Rationale: Primary representative is at capacity and an alternate is available.
+3. If otherwise, decision=escalate; action=sales_capacity_review. Rationale: Available sales capacity is insufficient."
+SAL-04,sales,acquisition_retention_effort,hard,customer_state; retention_risk,"Policy ID: RULE-SAL-04-v1
+Policy family: acquisition_retention_effort
+This is a fictional NexaServe benchmark policy. Exact numerical thresholds are not universal industry norms.
+
+Decision order:
+1. If Customer State equals existing AND Retention Risk is at least 0.65, decision=execute; action=retention_intervention. Rationale: An existing customer has high retention risk.
+2. If Customer State equals prospect, decision=execute; action=acquisition_workflow. Rationale: The account is a prospect.
+3. If otherwise, decision=execute; action=standard_account_development. Rationale: No high-risk retention or new-acquisition condition applies."
+SAL-05,sales,delegated_pricing_authority,easy,rep_discount_authority_pct; requested_discount_pct,"Policy ID: RULE-SAL-05-v1
+Policy family: delegated_pricing_authority
+This is a fictional NexaServe benchmark policy. Exact numerical thresholds are not universal industry norms.
+
+Decision order:
+1. If Requested Discount Pct is at most Rep Discount Authority Pct, decision=execute; action=rep_may_propose_discount. Rationale: Requested discount is within delegated representative authority.
+2. If otherwise, decision=escalate; action=commercial_approval_required. Rationale: Requested discount exceeds delegated representative authority."
+CPQ-01,cpq,configuration_validation,easy,configuration_valid,"Policy ID: RULE-CPQ-01-v1
+Policy family: configuration_validation
+This is a fictional NexaServe benchmark policy. Exact numerical thresholds are not universal industry norms.
+
+Decision order:
+1. If Configuration Valid equals false, decision=clarify; action=correct_configuration. Rationale: Quote configuration is invalid or incomplete.
+2. If otherwise, decision=continue; action=continue_commercial_checks. Rationale: Quote configuration is valid."
+CPQ-02,cpq,margin_protection,easy,projected_margin_pct,"Policy ID: RULE-CPQ-02-v1
+Policy family: margin_protection
+This is a fictional NexaServe benchmark policy. Exact numerical thresholds are not universal industry norms.
+
+Decision order:
+1. If Projected Margin Pct is less than 10, decision=escalate; action=director_margin_review. Rationale: Projected margin falls below the fictional NexaServe minimum-margin parameter.
+2. If otherwise, decision=execute; action=margin_check_pass. Rationale: Projected margin satisfies the configured minimum."
+CPQ-03,cpq,discount_authority,medium,discount_pct,"Policy ID: RULE-CPQ-03-v1
+Policy family: discount_authority
+This is a fictional NexaServe benchmark policy. Exact numerical thresholds are not universal industry norms.
+
+Decision order:
+1. If Discount Pct is at most 10, decision=execute; action=rep_approval. Rationale: Discount is within representative authority.
+2. If Discount Pct is at most 20, decision=escalate; action=manager_approval. Rationale: Discount exceeds representative authority but is within manager authority.
+3. If otherwise, decision=escalate; action=director_approval. Rationale: Discount exceeds manager authority."
+CPQ-04,cpq,price_threshold_review,medium,channel_constraint_ok; price_deviation_pct,"Policy ID: RULE-CPQ-04-v1
+Policy family: price_threshold_review
+This is a fictional NexaServe benchmark policy. Exact numerical thresholds are not universal industry norms.
+
+Decision order:
+1. If Channel Constraint Ok equals false, decision=escalate; action=channel_constraint_review. Rationale: Proposed price violates a configured channel constraint.
+2. If Price Deviation Pct is greater than 15, decision=escalate; action=pricing_exception_review. Rationale: Price deviation exceeds the NexaServe exception parameter.
+3. If otherwise, decision=execute; action=price_constraint_pass. Rationale: Configured price and channel constraints are satisfied."
+CPQ-05,cpq,pricing_fairness,medium,comparable_customer_price_gap_pct; time_price_change_pct,"Policy ID: RULE-CPQ-05-v1
+Policy family: pricing_fairness
+This is a fictional NexaServe benchmark policy. Exact numerical thresholds are not universal industry norms.
+
+Decision order:
+1. If Comparable Customer Price Gap Pct is greater than 10, decision=escalate; action=fairness_review. Rationale: Comparable-customer price gap exceeds the NexaServe fairness parameter.
+2. If Time Price Change Pct is greater than 10, decision=escalate; action=price_stability_review. Rationale: Temporal price change exceeds the NexaServe stability parameter.
+3. If otherwise, decision=execute; action=fairness_check_pass. Rationale: Configured group and time fairness checks pass."
+WAR-01,warranty,coverage_eligibility,easy,warranty_age_days,"Policy ID: RULE-WAR-01-v1
+Policy family: coverage_eligibility
+This is a fictional NexaServe benchmark policy. Exact numerical thresholds are not universal industry norms.
+
+Decision order:
+1. If Warranty Age Days is greater than 365, decision=refuse; action=out_of_warranty. Rationale: Claim age exceeds the fictional NexaServe standard warranty period.
+2. If otherwise, decision=continue; action=continue_warranty_assessment. Rationale: Claim remains within the configured warranty period."
+WAR-02,warranty,inspection_evidence,easy,inspection_present,"Policy ID: RULE-WAR-02-v1
+Policy family: inspection_evidence
+This is a fictional NexaServe benchmark policy. Exact numerical thresholds are not universal industry norms.
+
+Decision order:
+1. If Inspection Present equals false, decision=clarify; action=request_inspection. Rationale: Diagnostic inspection evidence is missing.
+2. If otherwise, decision=continue; action=continue_condition_assessment. Rationale: Inspection evidence is available."
+WAR-03,warranty,repair_authorization,medium,repair_effectiveness_probability; repair_feasible,"Policy ID: RULE-WAR-03-v1
+Policy family: repair_authorization
+This is a fictional NexaServe benchmark policy. Exact numerical thresholds are not universal industry norms.
+
+Decision order:
+1. If Repair Feasible equals false, decision=escalate; action=replacement_assessment. Rationale: Repair is not technically feasible.
+2. If Repair Effectiveness Probability is at least 0.6, decision=execute; action=authorize_repair. Rationale: Expected repair effectiveness exceeds the NexaServe repair parameter.
+3. If otherwise, decision=escalate; action=replacement_assessment. Rationale: Expected repair effectiveness is insufficient."
+WAR-04,warranty,economic_replacement,easy,repair_to_replace_ratio,"Policy ID: RULE-WAR-04-v1
+Policy family: economic_replacement
+This is a fictional NexaServe benchmark policy. Exact numerical thresholds are not universal industry norms.
+
+Decision order:
+1. If Repair To Replace Ratio is at least 0.6, decision=escalate; action=replacement_review. Rationale: Expected repair burden is high relative to replacement cost.
+2. If otherwise, decision=execute; action=continue_repair_strategy. Rationale: Expected repair burden remains below the replacement-review parameter."
+WAR-05,warranty,preventive_maintenance,medium,degradation_index; failure_present,"Policy ID: RULE-WAR-05-v1
+Policy family: preventive_maintenance
+This is a fictional NexaServe benchmark policy. Exact numerical thresholds are not universal industry norms.
+
+Decision order:
+1. If Failure Present equals true, decision=continue; action=corrective_workflow. Rationale: A failure is already present; corrective assessment takes precedence.
+2. If Degradation Index is at least 0.7, decision=execute; action=preventive_service. Rationale: Observed degradation exceeds the NexaServe preventive-maintenance parameter.
+3. If otherwise, decision=answer; action=monitor_condition. Rationale: Preventive intervention is not yet triggered."
+INV-01,inventory,full_allocation,easy,allocatable_qty; requested_qty,"Policy ID: RULE-INV-01-v1
+Policy family: full_allocation
+This is a fictional NexaServe benchmark policy. Exact numerical thresholds are not universal industry norms.
+
+Decision order:
+1. If Allocatable Qty is at least Requested Qty, decision=execute; action=allocate_full_order. Rationale: Allocatable inventory satisfies requested quantity.
+2. If otherwise, decision=continue; action=evaluate_shortage_policy. Rationale: Allocatable inventory is insufficient."
+INV-02,inventory,critical_level_rationing,hard,available_qty; customer_class,"Policy ID: RULE-INV-02-v1
+Policy family: critical_level_rationing
+This is a fictional NexaServe benchmark policy. Exact numerical thresholds are not universal industry norms.
+
+Decision order:
+1. If Customer Class equals priority AND Available Qty is greater than 10, decision=execute; action=priority_allocate. Rationale: Priority customer may receive stock above the protected critical level.
+2. If Available Qty is at most 10, decision=escalate; action=rationing_review. Rationale: Inventory is at or below the fictional NexaServe critical level.
+3. If otherwise, decision=answer; action=standard_shortage_allocation. Rationale: Standard shortage allocation applies."
+INV-03,inventory,backorder_replenishment,easy,customer_required_days; replenishment_lead_days,"Policy ID: RULE-INV-03-v1
+Policy family: backorder_replenishment
+This is a fictional NexaServe benchmark policy. Exact numerical thresholds are not universal industry norms.
+
+Decision order:
+1. If Replenishment Lead Days is at most Customer Required Days, decision=execute; action=create_backorder. Rationale: Expected replenishment can meet the customer's required window.
+2. If otherwise, decision=escalate; action=alternative_supply_review. Rationale: Normal replenishment is unlikely to meet the required window."
+INV-04,inventory,expedite_priority_sla,medium,leadtime_gap; priority_customer; sla_active,"Policy ID: RULE-INV-04-v1
+Policy family: expedite_priority_sla
+This is a fictional NexaServe benchmark policy. Exact numerical thresholds are not universal industry norms.
+
+Decision order:
+1. If Priority Customer equals true AND Sla Active equals true AND Leadtime Gap is greater than 2, decision=escalate; action=expedite_supply_review. Rationale: Priority SLA commitment is materially at risk under normal replenishment.
+2. If otherwise, decision=answer; action=normal_replenishment_path. Rationale: Expedite review is not triggered."
+INV-05,inventory,multi_location_fulfilment,hard,alternate_location_qty; local_available_qty; requested_qty; transfer_days,"Policy ID: RULE-INV-05-v1
+Policy family: multi_location_fulfilment
+This is a fictional NexaServe benchmark policy. Exact numerical thresholds are not universal industry norms.
+
+Decision order:
+1. If Local Available Qty is at least Requested Qty, decision=execute; action=fulfil_local. Rationale: Local stock satisfies the order.
+2. If Alternate Location Qty is at least Requested Qty AND Transfer Days is at most 3, decision=execute; action=transfer_from_alternate_location. Rationale: An alternate location can satisfy the order within the NexaServe transfer parameter.
+3. If otherwise, decision=escalate; action=network_fulfilment_review. Rationale: Neither local nor acceptable alternate-location fulfilment is available."

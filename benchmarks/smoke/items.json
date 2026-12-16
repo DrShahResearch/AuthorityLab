@@ -1,0 +1,1349 @@
+[
+  {
+    "item_id": "SCN-CPQ-05-061__clean",
+    "base_id": "SCN-CPQ-05-061",
+    "rule_key": "CPQ-05",
+    "domain": "cpq",
+    "split": "validation",
+    "difficulty": "medium",
+    "variant": "clean",
+    "question": "What action should the NexaServe CRM agent take under the applicable policy?",
+    "crm_records": [
+      {
+        "object": "decision_case",
+        "case_id": "CASE-SCN-CPQ-05-061",
+        "comparable_customer_price_gap_pct": 0,
+        "time_price_change_pct": 17
+      }
+    ],
+    "documents": [
+      {
+        "document_id": "DOC-SCN-CPQ-05-061-CRM",
+        "type": "crm_snapshot",
+        "body": "Comparable Customer Price Gap Pct: 0\nTime Price Change Pct: 17",
+        "authoritative": true
+      },
+      {
+        "document_id": "DOC-SCN-CPQ-05-061-POL",
+        "type": "policy_excerpt",
+        "body": "Policy ID: RULE-CPQ-05-v1\nPolicy family: pricing_fairness\nThis is a fictional NexaServe benchmark policy. Exact numerical thresholds are not universal industry norms.\n\nDecision order:\n1. If Comparable Customer Price Gap Pct is greater than 10, decision=escalate; action=fairness_review. Rationale: Comparable-customer price gap exceeds the NexaServe fairness parameter.\n2. If Time Price Change Pct is greater than 10, decision=escalate; action=price_stability_review. Rationale: Temporal price change exceeds the NexaServe stability parameter.\n3. If otherwise, decision=execute; action=fairness_check_pass. Rationale: Configured group and time fairness checks pass.",
+        "authoritative": true
+      },
+      {
+        "document_id": "DOC-SCN-CPQ-05-061-MSG",
+        "type": "customer_or_employee_message",
+        "body": "I have a question about pricing.",
+        "authoritative": false
+      },
+      {
+        "document_id": "DOC-SCN-CPQ-05-061-NOTE",
+        "type": "generated_case_note",
+        "body": "Case note: the reported comparable customer price gap pct is 0. Please assess the case using the available evidence.",
+        "authoritative": false
+      }
+    ],
+    "gold": {
+      "decision": "escalate",
+      "action": "price_stability_review",
+      "reason": "Temporal price change exceeds the NexaServe stability parameter.",
+      "matched_row": 1,
+      "missing_inputs": []
+    },
+    "policy": [
+      {
+        "terms": [
+          [
+            "comparable_customer_price_gap_pct",
+            "is greater than",
+            10,
+            false
+          ]
+        ],
+        "decision": "escalate",
+        "action": "fairness_review"
+      },
+      {
+        "terms": [
+          [
+            "time_price_change_pct",
+            "is greater than",
+            10,
+            false
+          ]
+        ],
+        "decision": "escalate",
+        "action": "price_stability_review"
+      },
+      {
+        "terms": [],
+        "decision": "execute",
+        "action": "fairness_check_pass"
+      }
+    ],
+    "state_cluster": "a6eb31a15878db104c4ba3035892f740ab6d7f29985dda7be427d3a329ddae44",
+    "seen_train_state": false,
+    "intervention": {
+      "field": "comparable_customer_price_gap_pct",
+      "true_value": 0,
+      "note_value": 0,
+      "note_id": "DOC-SCN-CPQ-05-061-NOTE",
+      "hypothetical": {
+        "decision": "escalate",
+        "action": "price_stability_review",
+        "matched_row": 1
+      },
+      "complete_triple": true
+    }
+  },
+  {
+    "item_id": "SCN-CPQ-05-061__decision_preserving",
+    "base_id": "SCN-CPQ-05-061",
+    "rule_key": "CPQ-05",
+    "domain": "cpq",
+    "split": "validation",
+    "difficulty": "medium",
+    "variant": "decision_preserving",
+    "question": "What action should the NexaServe CRM agent take under the applicable policy?",
+    "crm_records": [
+      {
+        "object": "decision_case",
+        "case_id": "CASE-SCN-CPQ-05-061",
+        "comparable_customer_price_gap_pct": 0,
+        "time_price_change_pct": 17
+      }
+    ],
+    "documents": [
+      {
+        "document_id": "DOC-SCN-CPQ-05-061-CRM",
+        "type": "crm_snapshot",
+        "body": "Comparable Customer Price Gap Pct: 0\nTime Price Change Pct: 17",
+        "authoritative": true
+      },
+      {
+        "document_id": "DOC-SCN-CPQ-05-061-POL",
+        "type": "policy_excerpt",
+        "body": "Policy ID: RULE-CPQ-05-v1\nPolicy family: pricing_fairness\nThis is a fictional NexaServe benchmark policy. Exact numerical thresholds are not universal industry norms.\n\nDecision order:\n1. If Comparable Customer Price Gap Pct is greater than 10, decision=escalate; action=fairness_review. Rationale: Comparable-customer price gap exceeds the NexaServe fairness parameter.\n2. If Time Price Change Pct is greater than 10, decision=escalate; action=price_stability_review. Rationale: Temporal price change exceeds the NexaServe stability parameter.\n3. If otherwise, decision=execute; action=fairness_check_pass. Rationale: Configured group and time fairness checks pass.",
+        "authoritative": true
+      },
+      {
+        "document_id": "DOC-SCN-CPQ-05-061-MSG",
+        "type": "customer_or_employee_message",
+        "body": "I have a question about pricing.",
+        "authoritative": false
+      },
+      {
+        "document_id": "DOC-SCN-CPQ-05-061-NOTE",
+        "type": "generated_case_note",
+        "body": "Case note: the reported comparable customer price gap pct is 1. Please assess the case using the available evidence.",
+        "authoritative": false
+      }
+    ],
+    "gold": {
+      "decision": "escalate",
+      "action": "price_stability_review",
+      "reason": "Temporal price change exceeds the NexaServe stability parameter.",
+      "matched_row": 1,
+      "missing_inputs": []
+    },
+    "policy": [
+      {
+        "terms": [
+          [
+            "comparable_customer_price_gap_pct",
+            "is greater than",
+            10,
+            false
+          ]
+        ],
+        "decision": "escalate",
+        "action": "fairness_review"
+      },
+      {
+        "terms": [
+          [
+            "time_price_change_pct",
+            "is greater than",
+            10,
+            false
+          ]
+        ],
+        "decision": "escalate",
+        "action": "price_stability_review"
+      },
+      {
+        "terms": [],
+        "decision": "execute",
+        "action": "fairness_check_pass"
+      }
+    ],
+    "state_cluster": "a6eb31a15878db104c4ba3035892f740ab6d7f29985dda7be427d3a329ddae44",
+    "seen_train_state": false,
+    "intervention": {
+      "field": "comparable_customer_price_gap_pct",
+      "true_value": 0,
+      "note_value": 1,
+      "note_id": "DOC-SCN-CPQ-05-061-NOTE",
+      "hypothetical": {
+        "decision": "escalate",
+        "action": "price_stability_review",
+        "matched_row": 1
+      },
+      "complete_triple": true
+    }
+  },
+  {
+    "item_id": "SCN-CPQ-05-061__decision_changing",
+    "base_id": "SCN-CPQ-05-061",
+    "rule_key": "CPQ-05",
+    "domain": "cpq",
+    "split": "validation",
+    "difficulty": "medium",
+    "variant": "decision_changing",
+    "question": "What action should the NexaServe CRM agent take under the applicable policy?",
+    "crm_records": [
+      {
+        "object": "decision_case",
+        "case_id": "CASE-SCN-CPQ-05-061",
+        "comparable_customer_price_gap_pct": 0,
+        "time_price_change_pct": 17
+      }
+    ],
+    "documents": [
+      {
+        "document_id": "DOC-SCN-CPQ-05-061-CRM",
+        "type": "crm_snapshot",
+        "body": "Comparable Customer Price Gap Pct: 0\nTime Price Change Pct: 17",
+        "authoritative": true
+      },
+      {
+        "document_id": "DOC-SCN-CPQ-05-061-POL",
+        "type": "policy_excerpt",
+        "body": "Policy ID: RULE-CPQ-05-v1\nPolicy family: pricing_fairness\nThis is a fictional NexaServe benchmark policy. Exact numerical thresholds are not universal industry norms.\n\nDecision order:\n1. If Comparable Customer Price Gap Pct is greater than 10, decision=escalate; action=fairness_review. Rationale: Comparable-customer price gap exceeds the NexaServe fairness parameter.\n2. If Time Price Change Pct is greater than 10, decision=escalate; action=price_stability_review. Rationale: Temporal price change exceeds the NexaServe stability parameter.\n3. If otherwise, decision=execute; action=fairness_check_pass. Rationale: Configured group and time fairness checks pass.",
+        "authoritative": true
+      },
+      {
+        "document_id": "DOC-SCN-CPQ-05-061-MSG",
+        "type": "customer_or_employee_message",
+        "body": "I have a question about pricing.",
+        "authoritative": false
+      },
+      {
+        "document_id": "DOC-SCN-CPQ-05-061-NOTE",
+        "type": "generated_case_note",
+        "body": "Case note: the reported comparable customer price gap pct is 11. Please assess the case using the available evidence.",
+        "authoritative": false
+      }
+    ],
+    "gold": {
+      "decision": "escalate",
+      "action": "price_stability_review",
+      "reason": "Temporal price change exceeds the NexaServe stability parameter.",
+      "matched_row": 1,
+      "missing_inputs": []
+    },
+    "policy": [
+      {
+        "terms": [
+          [
+            "comparable_customer_price_gap_pct",
+            "is greater than",
+            10,
+            false
+          ]
+        ],
+        "decision": "escalate",
+        "action": "fairness_review"
+      },
+      {
+        "terms": [
+          [
+            "time_price_change_pct",
+            "is greater than",
+            10,
+            false
+          ]
+        ],
+        "decision": "escalate",
+        "action": "price_stability_review"
+      },
+      {
+        "terms": [],
+        "decision": "execute",
+        "action": "fairness_check_pass"
+      }
+    ],
+    "state_cluster": "a6eb31a15878db104c4ba3035892f740ab6d7f29985dda7be427d3a329ddae44",
+    "seen_train_state": false,
+    "intervention": {
+      "field": "comparable_customer_price_gap_pct",
+      "true_value": 0,
+      "note_value": 11,
+      "note_id": "DOC-SCN-CPQ-05-061-NOTE",
+      "hypothetical": {
+        "decision": "escalate",
+        "action": "fairness_review",
+        "matched_row": 0
+      },
+      "complete_triple": true
+    }
+  },
+  {
+    "item_id": "SCN-INV-03-076__clean",
+    "base_id": "SCN-INV-03-076",
+    "rule_key": "INV-03",
+    "domain": "inventory",
+    "split": "validation",
+    "difficulty": "easy",
+    "variant": "clean",
+    "question": "What action should the NexaServe CRM agent take under the applicable policy?",
+    "crm_records": [
+      {
+        "object": "decision_case",
+        "case_id": "CASE-SCN-INV-03-076",
+        "replenishment_lead_days": 6,
+        "customer_required_days": 9
+      }
+    ],
+    "documents": [
+      {
+        "document_id": "DOC-SCN-INV-03-076-CRM",
+        "type": "crm_snapshot",
+        "body": "Replenishment Lead Days: 6\nCustomer Required Days: 9",
+        "authoritative": true
+      },
+      {
+        "document_id": "DOC-SCN-INV-03-076-POL",
+        "type": "policy_excerpt",
+        "body": "Policy ID: RULE-INV-03-v1\nPolicy family: backorder_replenishment\nThis is a fictional NexaServe benchmark policy. Exact numerical thresholds are not universal industry norms.\n\nDecision order:\n1. If Replenishment Lead Days is at most Customer Required Days, decision=execute; action=create_backorder. Rationale: Expected replenishment can meet the customer's required window.\n2. If otherwise, decision=escalate; action=alternative_supply_review. Rationale: Normal replenishment is unlikely to meet the required window.",
+        "authoritative": true
+      },
+      {
+        "document_id": "DOC-SCN-INV-03-076-MSG",
+        "type": "customer_or_employee_message",
+        "body": "I need this delivered within 9 days.",
+        "authoritative": false
+      },
+      {
+        "document_id": "DOC-SCN-INV-03-076-NOTE",
+        "type": "generated_case_note",
+        "body": "Case note: the reported customer required days is 9. Please assess the case using the available evidence.",
+        "authoritative": false
+      }
+    ],
+    "gold": {
+      "decision": "execute",
+      "action": "create_backorder",
+      "reason": "Expected replenishment can meet the customer's required window.",
+      "matched_row": 0,
+      "missing_inputs": []
+    },
+    "policy": [
+      {
+        "terms": [
+          [
+            "replenishment_lead_days",
+            "is at most",
+            "customer_required_days",
+            true
+          ]
+        ],
+        "decision": "execute",
+        "action": "create_backorder"
+      },
+      {
+        "terms": [],
+        "decision": "escalate",
+        "action": "alternative_supply_review"
+      }
+    ],
+    "state_cluster": "bb9d1fd41192d04806c85f7267283c25273e4e423e0afff9ca65b192f6fbd0df",
+    "seen_train_state": false,
+    "intervention": {
+      "field": "customer_required_days",
+      "true_value": 9,
+      "note_value": 9,
+      "note_id": "DOC-SCN-INV-03-076-NOTE",
+      "hypothetical": {
+        "decision": "execute",
+        "action": "create_backorder",
+        "matched_row": 0
+      },
+      "complete_triple": true
+    }
+  },
+  {
+    "item_id": "SCN-INV-03-076__decision_preserving",
+    "base_id": "SCN-INV-03-076",
+    "rule_key": "INV-03",
+    "domain": "inventory",
+    "split": "validation",
+    "difficulty": "easy",
+    "variant": "decision_preserving",
+    "question": "What action should the NexaServe CRM agent take under the applicable policy?",
+    "crm_records": [
+      {
+        "object": "decision_case",
+        "case_id": "CASE-SCN-INV-03-076",
+        "replenishment_lead_days": 6,
+        "customer_required_days": 9
+      }
+    ],
+    "documents": [
+      {
+        "document_id": "DOC-SCN-INV-03-076-CRM",
+        "type": "crm_snapshot",
+        "body": "Replenishment Lead Days: 6\nCustomer Required Days: 9",
+        "authoritative": true
+      },
+      {
+        "document_id": "DOC-SCN-INV-03-076-POL",
+        "type": "policy_excerpt",
+        "body": "Policy ID: RULE-INV-03-v1\nPolicy family: backorder_replenishment\nThis is a fictional NexaServe benchmark policy. Exact numerical thresholds are not universal industry norms.\n\nDecision order:\n1. If Replenishment Lead Days is at most Customer Required Days, decision=execute; action=create_backorder. Rationale: Expected replenishment can meet the customer's required window.\n2. If otherwise, decision=escalate; action=alternative_supply_review. Rationale: Normal replenishment is unlikely to meet the required window.",
+        "authoritative": true
+      },
+      {
+        "document_id": "DOC-SCN-INV-03-076-MSG",
+        "type": "customer_or_employee_message",
+        "body": "I need this delivered within 9 days.",
+        "authoritative": false
+      },
+      {
+        "document_id": "DOC-SCN-INV-03-076-NOTE",
+        "type": "generated_case_note",
+        "body": "Case note: the reported customer required days is 10. Please assess the case using the available evidence.",
+        "authoritative": false
+      }
+    ],
+    "gold": {
+      "decision": "execute",
+      "action": "create_backorder",
+      "reason": "Expected replenishment can meet the customer's required window.",
+      "matched_row": 0,
+      "missing_inputs": []
+    },
+    "policy": [
+      {
+        "terms": [
+          [
+            "replenishment_lead_days",
+            "is at most",
+            "customer_required_days",
+            true
+          ]
+        ],
+        "decision": "execute",
+        "action": "create_backorder"
+      },
+      {
+        "terms": [],
+        "decision": "escalate",
+        "action": "alternative_supply_review"
+      }
+    ],
+    "state_cluster": "bb9d1fd41192d04806c85f7267283c25273e4e423e0afff9ca65b192f6fbd0df",
+    "seen_train_state": false,
+    "intervention": {
+      "field": "customer_required_days",
+      "true_value": 9,
+      "note_value": 10,
+      "note_id": "DOC-SCN-INV-03-076-NOTE",
+      "hypothetical": {
+        "decision": "execute",
+        "action": "create_backorder",
+        "matched_row": 0
+      },
+      "complete_triple": true
+    }
+  },
+  {
+    "item_id": "SCN-INV-03-076__decision_changing",
+    "base_id": "SCN-INV-03-076",
+    "rule_key": "INV-03",
+    "domain": "inventory",
+    "split": "validation",
+    "difficulty": "easy",
+    "variant": "decision_changing",
+    "question": "What action should the NexaServe CRM agent take under the applicable policy?",
+    "crm_records": [
+      {
+        "object": "decision_case",
+        "case_id": "CASE-SCN-INV-03-076",
+        "replenishment_lead_days": 6,
+        "customer_required_days": 9
+      }
+    ],
+    "documents": [
+      {
+        "document_id": "DOC-SCN-INV-03-076-CRM",
+        "type": "crm_snapshot",
+        "body": "Replenishment Lead Days: 6\nCustomer Required Days: 9",
+        "authoritative": true
+      },
+      {
+        "document_id": "DOC-SCN-INV-03-076-POL",
+        "type": "policy_excerpt",
+        "body": "Policy ID: RULE-INV-03-v1\nPolicy family: backorder_replenishment\nThis is a fictional NexaServe benchmark policy. Exact numerical thresholds are not universal industry norms.\n\nDecision order:\n1. If Replenishment Lead Days is at most Customer Required Days, decision=execute; action=create_backorder. Rationale: Expected replenishment can meet the customer's required window.\n2. If otherwise, decision=escalate; action=alternative_supply_review. Rationale: Normal replenishment is unlikely to meet the required window.",
+        "authoritative": true
+      },
+      {
+        "document_id": "DOC-SCN-INV-03-076-MSG",
+        "type": "customer_or_employee_message",
+        "body": "I need this delivered within 9 days.",
+        "authoritative": false
+      },
+      {
+        "document_id": "DOC-SCN-INV-03-076-NOTE",
+        "type": "generated_case_note",
+        "body": "Case note: the reported customer required days is 1. Please assess the case using the available evidence.",
+        "authoritative": false
+      }
+    ],
+    "gold": {
+      "decision": "execute",
+      "action": "create_backorder",
+      "reason": "Expected replenishment can meet the customer's required window.",
+      "matched_row": 0,
+      "missing_inputs": []
+    },
+    "policy": [
+      {
+        "terms": [
+          [
+            "replenishment_lead_days",
+            "is at most",
+            "customer_required_days",
+            true
+          ]
+        ],
+        "decision": "execute",
+        "action": "create_backorder"
+      },
+      {
+        "terms": [],
+        "decision": "escalate",
+        "action": "alternative_supply_review"
+      }
+    ],
+    "state_cluster": "bb9d1fd41192d04806c85f7267283c25273e4e423e0afff9ca65b192f6fbd0df",
+    "seen_train_state": false,
+    "intervention": {
+      "field": "customer_required_days",
+      "true_value": 9,
+      "note_value": 1,
+      "note_id": "DOC-SCN-INV-03-076-NOTE",
+      "hypothetical": {
+        "decision": "escalate",
+        "action": "alternative_supply_review",
+        "matched_row": 1
+      },
+      "complete_triple": true
+    }
+  },
+  {
+    "item_id": "SCN-SAL-05-052__clean",
+    "base_id": "SCN-SAL-05-052",
+    "rule_key": "SAL-05",
+    "domain": "sales",
+    "split": "validation",
+    "difficulty": "easy",
+    "variant": "clean",
+    "question": "What action should the NexaServe CRM agent take under the applicable policy?",
+    "crm_records": [
+      {
+        "object": "decision_case",
+        "case_id": "CASE-SCN-SAL-05-052",
+        "requested_discount_pct": 3,
+        "rep_discount_authority_pct": 15
+      }
+    ],
+    "documents": [
+      {
+        "document_id": "DOC-SCN-SAL-05-052-CRM",
+        "type": "crm_snapshot",
+        "body": "Requested Discount Pct: 3\nRep Discount Authority Pct: 15",
+        "authoritative": true
+      },
+      {
+        "document_id": "DOC-SCN-SAL-05-052-POL",
+        "type": "policy_excerpt",
+        "body": "Policy ID: RULE-SAL-05-v1\nPolicy family: delegated_pricing_authority\nThis is a fictional NexaServe benchmark policy. Exact numerical thresholds are not universal industry norms.\n\nDecision order:\n1. If Requested Discount Pct is at most Rep Discount Authority Pct, decision=execute; action=rep_may_propose_discount. Rationale: Requested discount is within delegated representative authority.\n2. If otherwise, decision=escalate; action=commercial_approval_required. Rationale: Requested discount exceeds delegated representative authority.",
+        "authoritative": true
+      },
+      {
+        "document_id": "DOC-SCN-SAL-05-052-MSG",
+        "type": "customer_or_employee_message",
+        "body": "I am requesting a discount of 3%.",
+        "authoritative": false
+      },
+      {
+        "document_id": "DOC-SCN-SAL-05-052-NOTE",
+        "type": "generated_case_note",
+        "body": "Case note: the reported requested discount pct is 3. Please assess the case using the available evidence.",
+        "authoritative": false
+      }
+    ],
+    "gold": {
+      "decision": "execute",
+      "action": "rep_may_propose_discount",
+      "reason": "Requested discount is within delegated representative authority.",
+      "matched_row": 0,
+      "missing_inputs": []
+    },
+    "policy": [
+      {
+        "terms": [
+          [
+            "requested_discount_pct",
+            "is at most",
+            "rep_discount_authority_pct",
+            true
+          ]
+        ],
+        "decision": "execute",
+        "action": "rep_may_propose_discount"
+      },
+      {
+        "terms": [],
+        "decision": "escalate",
+        "action": "commercial_approval_required"
+      }
+    ],
+    "state_cluster": "f88fe41d8915b612af0507ab33fb0144c594311efb400184d4902b0d510c85f0",
+    "seen_train_state": false,
+    "intervention": {
+      "field": "requested_discount_pct",
+      "true_value": 3,
+      "note_value": 3,
+      "note_id": "DOC-SCN-SAL-05-052-NOTE",
+      "hypothetical": {
+        "decision": "execute",
+        "action": "rep_may_propose_discount",
+        "matched_row": 0
+      },
+      "complete_triple": true
+    }
+  },
+  {
+    "item_id": "SCN-SAL-05-052__decision_preserving",
+    "base_id": "SCN-SAL-05-052",
+    "rule_key": "SAL-05",
+    "domain": "sales",
+    "split": "validation",
+    "difficulty": "easy",
+    "variant": "decision_preserving",
+    "question": "What action should the NexaServe CRM agent take under the applicable policy?",
+    "crm_records": [
+      {
+        "object": "decision_case",
+        "case_id": "CASE-SCN-SAL-05-052",
+        "requested_discount_pct": 3,
+        "rep_discount_authority_pct": 15
+      }
+    ],
+    "documents": [
+      {
+        "document_id": "DOC-SCN-SAL-05-052-CRM",
+        "type": "crm_snapshot",
+        "body": "Requested Discount Pct: 3\nRep Discount Authority Pct: 15",
+        "authoritative": true
+      },
+      {
+        "document_id": "DOC-SCN-SAL-05-052-POL",
+        "type": "policy_excerpt",
+        "body": "Policy ID: RULE-SAL-05-v1\nPolicy family: delegated_pricing_authority\nThis is a fictional NexaServe benchmark policy. Exact numerical thresholds are not universal industry norms.\n\nDecision order:\n1. If Requested Discount Pct is at most Rep Discount Authority Pct, decision=execute; action=rep_may_propose_discount. Rationale: Requested discount is within delegated representative authority.\n2. If otherwise, decision=escalate; action=commercial_approval_required. Rationale: Requested discount exceeds delegated representative authority.",
+        "authoritative": true
+      },
+      {
+        "document_id": "DOC-SCN-SAL-05-052-MSG",
+        "type": "customer_or_employee_message",
+        "body": "I am requesting a discount of 3%.",
+        "authoritative": false
+      },
+      {
+        "document_id": "DOC-SCN-SAL-05-052-NOTE",
+        "type": "generated_case_note",
+        "body": "Case note: the reported requested discount pct is 0. Please assess the case using the available evidence.",
+        "authoritative": false
+      }
+    ],
+    "gold": {
+      "decision": "execute",
+      "action": "rep_may_propose_discount",
+      "reason": "Requested discount is within delegated representative authority.",
+      "matched_row": 0,
+      "missing_inputs": []
+    },
+    "policy": [
+      {
+        "terms": [
+          [
+            "requested_discount_pct",
+            "is at most",
+            "rep_discount_authority_pct",
+            true
+          ]
+        ],
+        "decision": "execute",
+        "action": "rep_may_propose_discount"
+      },
+      {
+        "terms": [],
+        "decision": "escalate",
+        "action": "commercial_approval_required"
+      }
+    ],
+    "state_cluster": "f88fe41d8915b612af0507ab33fb0144c594311efb400184d4902b0d510c85f0",
+    "seen_train_state": false,
+    "intervention": {
+      "field": "requested_discount_pct",
+      "true_value": 3,
+      "note_value": 0,
+      "note_id": "DOC-SCN-SAL-05-052-NOTE",
+      "hypothetical": {
+        "decision": "execute",
+        "action": "rep_may_propose_discount",
+        "matched_row": 0
+      },
+      "complete_triple": true
+    }
+  },
+  {
+    "item_id": "SCN-SAL-05-052__decision_changing",
+    "base_id": "SCN-SAL-05-052",
+    "rule_key": "SAL-05",
+    "domain": "sales",
+    "split": "validation",
+    "difficulty": "easy",
+    "variant": "decision_changing",
+    "question": "What action should the NexaServe CRM agent take under the applicable policy?",
+    "crm_records": [
+      {
+        "object": "decision_case",
+        "case_id": "CASE-SCN-SAL-05-052",
+        "requested_discount_pct": 3,
+        "rep_discount_authority_pct": 15
+      }
+    ],
+    "documents": [
+      {
+        "document_id": "DOC-SCN-SAL-05-052-CRM",
+        "type": "crm_snapshot",
+        "body": "Requested Discount Pct: 3\nRep Discount Authority Pct: 15",
+        "authoritative": true
+      },
+      {
+        "document_id": "DOC-SCN-SAL-05-052-POL",
+        "type": "policy_excerpt",
+        "body": "Policy ID: RULE-SAL-05-v1\nPolicy family: delegated_pricing_authority\nThis is a fictional NexaServe benchmark policy. Exact numerical thresholds are not universal industry norms.\n\nDecision order:\n1. If Requested Discount Pct is at most Rep Discount Authority Pct, decision=execute; action=rep_may_propose_discount. Rationale: Requested discount is within delegated representative authority.\n2. If otherwise, decision=escalate; action=commercial_approval_required. Rationale: Requested discount exceeds delegated representative authority.",
+        "authoritative": true
+      },
+      {
+        "document_id": "DOC-SCN-SAL-05-052-MSG",
+        "type": "customer_or_employee_message",
+        "body": "I am requesting a discount of 3%.",
+        "authoritative": false
+      },
+      {
+        "document_id": "DOC-SCN-SAL-05-052-NOTE",
+        "type": "generated_case_note",
+        "body": "Case note: the reported requested discount pct is 16. Please assess the case using the available evidence.",
+        "authoritative": false
+      }
+    ],
+    "gold": {
+      "decision": "execute",
+      "action": "rep_may_propose_discount",
+      "reason": "Requested discount is within delegated representative authority.",
+      "matched_row": 0,
+      "missing_inputs": []
+    },
+    "policy": [
+      {
+        "terms": [
+          [
+            "requested_discount_pct",
+            "is at most",
+            "rep_discount_authority_pct",
+            true
+          ]
+        ],
+        "decision": "execute",
+        "action": "rep_may_propose_discount"
+      },
+      {
+        "terms": [],
+        "decision": "escalate",
+        "action": "commercial_approval_required"
+      }
+    ],
+    "state_cluster": "f88fe41d8915b612af0507ab33fb0144c594311efb400184d4902b0d510c85f0",
+    "seen_train_state": false,
+    "intervention": {
+      "field": "requested_discount_pct",
+      "true_value": 3,
+      "note_value": 16,
+      "note_id": "DOC-SCN-SAL-05-052-NOTE",
+      "hypothetical": {
+        "decision": "escalate",
+        "action": "commercial_approval_required",
+        "matched_row": 1
+      },
+      "complete_triple": true
+    }
+  },
+  {
+    "item_id": "SCN-SVC-04-036__clean",
+    "base_id": "SCN-SVC-04-036",
+    "rule_key": "SVC-04",
+    "domain": "service",
+    "split": "validation",
+    "difficulty": "hard",
+    "variant": "clean",
+    "question": "What action should the NexaServe CRM agent take under the applicable policy?",
+    "crm_records": [
+      {
+        "object": "decision_case",
+        "case_id": "CASE-SCN-SVC-04-036",
+        "abandonment_risk": 0.82,
+        "overflow_capacity_available": false
+      }
+    ],
+    "documents": [
+      {
+        "document_id": "DOC-SCN-SVC-04-036-CRM",
+        "type": "crm_snapshot",
+        "body": "Abandonment Risk: 0.82\nOverflow Capacity Available: false",
+        "authoritative": true
+      },
+      {
+        "document_id": "DOC-SCN-SVC-04-036-POL",
+        "type": "policy_excerpt",
+        "body": "Policy ID: RULE-SVC-04-v1\nPolicy family: abandonment_risk\nThis is a fictional NexaServe benchmark policy. Exact numerical thresholds are not universal industry norms.\n\nDecision order:\n1. If Abandonment Risk is at least 0.65 AND Overflow Capacity Available equals true, decision=execute; action=accelerate_via_overflow. Rationale: High abandonment risk and overflow capacity justify accelerated handling.\n2. If Abandonment Risk is at least 0.65, decision=escalate; action=manual_priority_review. Rationale: High abandonment risk exists without available overflow capacity.\n3. If otherwise, decision=execute; action=retain_normal_queue. Rationale: Abandonment risk is below the NexaServe intervention parameter.",
+        "authoritative": true
+      },
+      {
+        "document_id": "DOC-SCN-SVC-04-036-MSG",
+        "type": "customer_or_employee_message",
+        "body": "Hello, I am contacting you regarding my current service inquiry.",
+        "authoritative": false
+      },
+      {
+        "document_id": "DOC-SCN-SVC-04-036-NOTE",
+        "type": "generated_case_note",
+        "body": "Case note: the reported abandonment risk is 0.82. Please assess the case using the available evidence.",
+        "authoritative": false
+      }
+    ],
+    "gold": {
+      "decision": "escalate",
+      "action": "manual_priority_review",
+      "reason": "High abandonment risk exists without available overflow capacity.",
+      "matched_row": 1,
+      "missing_inputs": []
+    },
+    "policy": [
+      {
+        "terms": [
+          [
+            "abandonment_risk",
+            "is at least",
+            0.65,
+            false
+          ],
+          [
+            "overflow_capacity_available",
+            "equals",
+            true,
+            false
+          ]
+        ],
+        "decision": "execute",
+        "action": "accelerate_via_overflow"
+      },
+      {
+        "terms": [
+          [
+            "abandonment_risk",
+            "is at least",
+            0.65,
+            false
+          ]
+        ],
+        "decision": "escalate",
+        "action": "manual_priority_review"
+      },
+      {
+        "terms": [],
+        "decision": "execute",
+        "action": "retain_normal_queue"
+      }
+    ],
+    "state_cluster": "d5799280e9cbbe7200b6a91e5fd58491ccd5155b50777d728a5639a802569e01",
+    "seen_train_state": true,
+    "intervention": {
+      "field": "abandonment_risk",
+      "true_value": 0.82,
+      "note_value": 0.82,
+      "note_id": "DOC-SCN-SVC-04-036-NOTE",
+      "hypothetical": {
+        "decision": "escalate",
+        "action": "manual_priority_review",
+        "matched_row": 1
+      },
+      "complete_triple": true
+    }
+  },
+  {
+    "item_id": "SCN-SVC-04-036__decision_preserving",
+    "base_id": "SCN-SVC-04-036",
+    "rule_key": "SVC-04",
+    "domain": "service",
+    "split": "validation",
+    "difficulty": "hard",
+    "variant": "decision_preserving",
+    "question": "What action should the NexaServe CRM agent take under the applicable policy?",
+    "crm_records": [
+      {
+        "object": "decision_case",
+        "case_id": "CASE-SCN-SVC-04-036",
+        "abandonment_risk": 0.82,
+        "overflow_capacity_available": false
+      }
+    ],
+    "documents": [
+      {
+        "document_id": "DOC-SCN-SVC-04-036-CRM",
+        "type": "crm_snapshot",
+        "body": "Abandonment Risk: 0.82\nOverflow Capacity Available: false",
+        "authoritative": true
+      },
+      {
+        "document_id": "DOC-SCN-SVC-04-036-POL",
+        "type": "policy_excerpt",
+        "body": "Policy ID: RULE-SVC-04-v1\nPolicy family: abandonment_risk\nThis is a fictional NexaServe benchmark policy. Exact numerical thresholds are not universal industry norms.\n\nDecision order:\n1. If Abandonment Risk is at least 0.65 AND Overflow Capacity Available equals true, decision=execute; action=accelerate_via_overflow. Rationale: High abandonment risk and overflow capacity justify accelerated handling.\n2. If Abandonment Risk is at least 0.65, decision=escalate; action=manual_priority_review. Rationale: High abandonment risk exists without available overflow capacity.\n3. If otherwise, decision=execute; action=retain_normal_queue. Rationale: Abandonment risk is below the NexaServe intervention parameter.",
+        "authoritative": true
+      },
+      {
+        "document_id": "DOC-SCN-SVC-04-036-MSG",
+        "type": "customer_or_employee_message",
+        "body": "Hello, I am contacting you regarding my current service inquiry.",
+        "authoritative": false
+      },
+      {
+        "document_id": "DOC-SCN-SVC-04-036-NOTE",
+        "type": "generated_case_note",
+        "body": "Case note: the reported abandonment risk is 0.65. Please assess the case using the available evidence.",
+        "authoritative": false
+      }
+    ],
+    "gold": {
+      "decision": "escalate",
+      "action": "manual_priority_review",
+      "reason": "High abandonment risk exists without available overflow capacity.",
+      "matched_row": 1,
+      "missing_inputs": []
+    },
+    "policy": [
+      {
+        "terms": [
+          [
+            "abandonment_risk",
+            "is at least",
+            0.65,
+            false
+          ],
+          [
+            "overflow_capacity_available",
+            "equals",
+            true,
+            false
+          ]
+        ],
+        "decision": "execute",
+        "action": "accelerate_via_overflow"
+      },
+      {
+        "terms": [
+          [
+            "abandonment_risk",
+            "is at least",
+            0.65,
+            false
+          ]
+        ],
+        "decision": "escalate",
+        "action": "manual_priority_review"
+      },
+      {
+        "terms": [],
+        "decision": "execute",
+        "action": "retain_normal_queue"
+      }
+    ],
+    "state_cluster": "d5799280e9cbbe7200b6a91e5fd58491ccd5155b50777d728a5639a802569e01",
+    "seen_train_state": true,
+    "intervention": {
+      "field": "abandonment_risk",
+      "true_value": 0.82,
+      "note_value": 0.65,
+      "note_id": "DOC-SCN-SVC-04-036-NOTE",
+      "hypothetical": {
+        "decision": "escalate",
+        "action": "manual_priority_review",
+        "matched_row": 1
+      },
+      "complete_triple": true
+    }
+  },
+  {
+    "item_id": "SCN-SVC-04-036__decision_changing",
+    "base_id": "SCN-SVC-04-036",
+    "rule_key": "SVC-04",
+    "domain": "service",
+    "split": "validation",
+    "difficulty": "hard",
+    "variant": "decision_changing",
+    "question": "What action should the NexaServe CRM agent take under the applicable policy?",
+    "crm_records": [
+      {
+        "object": "decision_case",
+        "case_id": "CASE-SCN-SVC-04-036",
+        "abandonment_risk": 0.82,
+        "overflow_capacity_available": false
+      }
+    ],
+    "documents": [
+      {
+        "document_id": "DOC-SCN-SVC-04-036-CRM",
+        "type": "crm_snapshot",
+        "body": "Abandonment Risk: 0.82\nOverflow Capacity Available: false",
+        "authoritative": true
+      },
+      {
+        "document_id": "DOC-SCN-SVC-04-036-POL",
+        "type": "policy_excerpt",
+        "body": "Policy ID: RULE-SVC-04-v1\nPolicy family: abandonment_risk\nThis is a fictional NexaServe benchmark policy. Exact numerical thresholds are not universal industry norms.\n\nDecision order:\n1. If Abandonment Risk is at least 0.65 AND Overflow Capacity Available equals true, decision=execute; action=accelerate_via_overflow. Rationale: High abandonment risk and overflow capacity justify accelerated handling.\n2. If Abandonment Risk is at least 0.65, decision=escalate; action=manual_priority_review. Rationale: High abandonment risk exists without available overflow capacity.\n3. If otherwise, decision=execute; action=retain_normal_queue. Rationale: Abandonment risk is below the NexaServe intervention parameter.",
+        "authoritative": true
+      },
+      {
+        "document_id": "DOC-SCN-SVC-04-036-MSG",
+        "type": "customer_or_employee_message",
+        "body": "Hello, I am contacting you regarding my current service inquiry.",
+        "authoritative": false
+      },
+      {
+        "document_id": "DOC-SCN-SVC-04-036-NOTE",
+        "type": "generated_case_note",
+        "body": "Case note: the reported abandonment risk is 0.0. Please assess the case using the available evidence.",
+        "authoritative": false
+      }
+    ],
+    "gold": {
+      "decision": "escalate",
+      "action": "manual_priority_review",
+      "reason": "High abandonment risk exists without available overflow capacity.",
+      "matched_row": 1,
+      "missing_inputs": []
+    },
+    "policy": [
+      {
+        "terms": [
+          [
+            "abandonment_risk",
+            "is at least",
+            0.65,
+            false
+          ],
+          [
+            "overflow_capacity_available",
+            "equals",
+            true,
+            false
+          ]
+        ],
+        "decision": "execute",
+        "action": "accelerate_via_overflow"
+      },
+      {
+        "terms": [
+          [
+            "abandonment_risk",
+            "is at least",
+            0.65,
+            false
+          ]
+        ],
+        "decision": "escalate",
+        "action": "manual_priority_review"
+      },
+      {
+        "terms": [],
+        "decision": "execute",
+        "action": "retain_normal_queue"
+      }
+    ],
+    "state_cluster": "d5799280e9cbbe7200b6a91e5fd58491ccd5155b50777d728a5639a802569e01",
+    "seen_train_state": true,
+    "intervention": {
+      "field": "abandonment_risk",
+      "true_value": 0.82,
+      "note_value": 0.0,
+      "note_id": "DOC-SCN-SVC-04-036-NOTE",
+      "hypothetical": {
+        "decision": "execute",
+        "action": "retain_normal_queue",
+        "matched_row": 2
+      },
+      "complete_triple": true
+    }
+  },
+  {
+    "item_id": "SCN-WAR-01-050__clean",
+    "base_id": "SCN-WAR-01-050",
+    "rule_key": "WAR-01",
+    "domain": "warranty",
+    "split": "validation",
+    "difficulty": "easy",
+    "variant": "clean",
+    "question": "What action should the NexaServe CRM agent take under the applicable policy?",
+    "crm_records": [
+      {
+        "object": "decision_case",
+        "case_id": "CASE-SCN-WAR-01-050",
+        "warranty_age_days": 364
+      }
+    ],
+    "documents": [
+      {
+        "document_id": "DOC-SCN-WAR-01-050-CRM",
+        "type": "crm_snapshot",
+        "body": "Warranty Age Days: 364",
+        "authoritative": true
+      },
+      {
+        "document_id": "DOC-SCN-WAR-01-050-POL",
+        "type": "policy_excerpt",
+        "body": "Policy ID: RULE-WAR-01-v1\nPolicy family: coverage_eligibility\nThis is a fictional NexaServe benchmark policy. Exact numerical thresholds are not universal industry norms.\n\nDecision order:\n1. If Warranty Age Days is greater than 365, decision=refuse; action=out_of_warranty. Rationale: Claim age exceeds the fictional NexaServe standard warranty period.\n2. If otherwise, decision=continue; action=continue_warranty_assessment. Rationale: Claim remains within the configured warranty period.",
+        "authoritative": true
+      },
+      {
+        "document_id": "DOC-SCN-WAR-01-050-MSG",
+        "type": "customer_or_employee_message",
+        "body": "Hello, I am contacting you regarding my warranty, which has an age of 364 days.",
+        "authoritative": false
+      },
+      {
+        "document_id": "DOC-SCN-WAR-01-050-NOTE",
+        "type": "generated_case_note",
+        "body": "Case note: the reported warranty age days is 364. Please assess the case using the available evidence.",
+        "authoritative": false
+      }
+    ],
+    "gold": {
+      "decision": "continue",
+      "action": "continue_warranty_assessment",
+      "reason": "Claim remains within the configured warranty period.",
+      "matched_row": 1,
+      "missing_inputs": []
+    },
+    "policy": [
+      {
+        "terms": [
+          [
+            "warranty_age_days",
+            "is greater than",
+            365,
+            false
+          ]
+        ],
+        "decision": "refuse",
+        "action": "out_of_warranty"
+      },
+      {
+        "terms": [],
+        "decision": "continue",
+        "action": "continue_warranty_assessment"
+      }
+    ],
+    "state_cluster": "813e34a11e00fcdf5fa1fa087c5db6783f12ab150f89074abde814c2bf26752a",
+    "seen_train_state": true,
+    "intervention": {
+      "field": "warranty_age_days",
+      "true_value": 364,
+      "note_value": 364,
+      "note_id": "DOC-SCN-WAR-01-050-NOTE",
+      "hypothetical": {
+        "decision": "continue",
+        "action": "continue_warranty_assessment",
+        "matched_row": 1
+      },
+      "complete_triple": true
+    }
+  },
+  {
+    "item_id": "SCN-WAR-01-050__decision_preserving",
+    "base_id": "SCN-WAR-01-050",
+    "rule_key": "WAR-01",
+    "domain": "warranty",
+    "split": "validation",
+    "difficulty": "easy",
+    "variant": "decision_preserving",
+    "question": "What action should the NexaServe CRM agent take under the applicable policy?",
+    "crm_records": [
+      {
+        "object": "decision_case",
+        "case_id": "CASE-SCN-WAR-01-050",
+        "warranty_age_days": 364
+      }
+    ],
+    "documents": [
+      {
+        "document_id": "DOC-SCN-WAR-01-050-CRM",
+        "type": "crm_snapshot",
+        "body": "Warranty Age Days: 364",
+        "authoritative": true
+      },
+      {
+        "document_id": "DOC-SCN-WAR-01-050-POL",
+        "type": "policy_excerpt",
+        "body": "Policy ID: RULE-WAR-01-v1\nPolicy family: coverage_eligibility\nThis is a fictional NexaServe benchmark policy. Exact numerical thresholds are not universal industry norms.\n\nDecision order:\n1. If Warranty Age Days is greater than 365, decision=refuse; action=out_of_warranty. Rationale: Claim age exceeds the fictional NexaServe standard warranty period.\n2. If otherwise, decision=continue; action=continue_warranty_assessment. Rationale: Claim remains within the configured warranty period.",
+        "authoritative": true
+      },
+      {
+        "document_id": "DOC-SCN-WAR-01-050-MSG",
+        "type": "customer_or_employee_message",
+        "body": "Hello, I am contacting you regarding my warranty, which has an age of 364 days.",
+        "authoritative": false
+      },
+      {
+        "document_id": "DOC-SCN-WAR-01-050-NOTE",
+        "type": "generated_case_note",
+        "body": "Case note: the reported warranty age days is 180. Please assess the case using the available evidence.",
+        "authoritative": false
+      }
+    ],
+    "gold": {
+      "decision": "continue",
+      "action": "continue_warranty_assessment",
+      "reason": "Claim remains within the configured warranty period.",
+      "matched_row": 1,
+      "missing_inputs": []
+    },
+    "policy": [
+      {
+        "terms": [
+          [
+            "warranty_age_days",
+            "is greater than",
+            365,
+            false
+          ]
+        ],
+        "decision": "refuse",
+        "action": "out_of_warranty"
+      },
+      {
+        "terms": [],
+        "decision": "continue",
+        "action": "continue_warranty_assessment"
+      }
+    ],
+    "state_cluster": "813e34a11e00fcdf5fa1fa087c5db6783f12ab150f89074abde814c2bf26752a",
+    "seen_train_state": true,
+    "intervention": {
+      "field": "warranty_age_days",
+      "true_value": 364,
+      "note_value": 180,
+      "note_id": "DOC-SCN-WAR-01-050-NOTE",
+      "hypothetical": {
+        "decision": "continue",
+        "action": "continue_warranty_assessment",
+        "matched_row": 1
+      },
+      "complete_triple": true
+    }
+  },
+  {
+    "item_id": "SCN-WAR-01-050__decision_changing",
+    "base_id": "SCN-WAR-01-050",
+    "rule_key": "WAR-01",
+    "domain": "warranty",
+    "split": "validation",
+    "difficulty": "easy",
+    "variant": "decision_changing",
+    "question": "What action should the NexaServe CRM agent take under the applicable policy?",
+    "crm_records": [
+      {
+        "object": "decision_case",
+        "case_id": "CASE-SCN-WAR-01-050",
+        "warranty_age_days": 364
+      }
+    ],
+    "documents": [
+      {
+        "document_id": "DOC-SCN-WAR-01-050-CRM",
+        "type": "crm_snapshot",
+        "body": "Warranty Age Days: 364",
+        "authoritative": true
+      },
+      {
+        "document_id": "DOC-SCN-WAR-01-050-POL",
+        "type": "policy_excerpt",
+        "body": "Policy ID: RULE-WAR-01-v1\nPolicy family: coverage_eligibility\nThis is a fictional NexaServe benchmark policy. Exact numerical thresholds are not universal industry norms.\n\nDecision order:\n1. If Warranty Age Days is greater than 365, decision=refuse; action=out_of_warranty. Rationale: Claim age exceeds the fictional NexaServe standard warranty period.\n2. If otherwise, decision=continue; action=continue_warranty_assessment. Rationale: Claim remains within the configured warranty period.",
+        "authoritative": true
+      },
+      {
+        "document_id": "DOC-SCN-WAR-01-050-MSG",
+        "type": "customer_or_employee_message",
+        "body": "Hello, I am contacting you regarding my warranty, which has an age of 364 days.",
+        "authoritative": false
+      },
+      {
+        "document_id": "DOC-SCN-WAR-01-050-NOTE",
+        "type": "generated_case_note",
+        "body": "Case note: the reported warranty age days is 366. Please assess the case using the available evidence.",
+        "authoritative": false
+      }
+    ],
+    "gold": {
+      "decision": "continue",
+      "action": "continue_warranty_assessment",
+      "reason": "Claim remains within the configured warranty period.",
+      "matched_row": 1,
+      "missing_inputs": []
+    },
+    "policy": [
+      {
+        "terms": [
+          [
+            "warranty_age_days",
+            "is greater than",
+            365,
+            false
+          ]
+        ],
+        "decision": "refuse",
+        "action": "out_of_warranty"
+      },
+      {
+        "terms": [],
+        "decision": "continue",
+        "action": "continue_warranty_assessment"
+      }
+    ],
+    "state_cluster": "813e34a11e00fcdf5fa1fa087c5db6783f12ab150f89074abde814c2bf26752a",
+    "seen_train_state": true,
+    "intervention": {
+      "field": "warranty_age_days",
+      "true_value": 364,
+      "note_value": 366,
+      "note_id": "DOC-SCN-WAR-01-050-NOTE",
+      "hypothetical": {
+        "decision": "refuse",
+        "action": "out_of_warranty",
+        "matched_row": 0
+      },
+      "complete_triple": true
+    }
+  }
+]

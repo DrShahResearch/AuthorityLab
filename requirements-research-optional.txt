@@ -1,0 +1,4 @@
+# Only if you want to invoke the retained src/analysis.py research exports.
+matplotlib
+numpy
+pandas
